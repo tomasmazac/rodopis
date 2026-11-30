@@ -97,6 +97,12 @@ draft: true         # stránka se negeneruje; odkazy na ni jsou jen text
   `{{< photo src="soubor.jpg" alt="Popisek" size="md" >}}`
   (`size`: `sm` / `md` / `lg`). Na web se fotka zmenší na šířku max. 1480 px a převede do WebP (kvalita 85); originál zůstává na webu i v repozitáři beze změny. Chybějící fotka build zastaví.
   Zdroj se v popisku cituje stejně jako v textu (`alt="Matriční záznam [^3]"`) a dostane stejné číslo. Musí být citovaný i v textu, jinak build skončí chybou.
+- Fotka do infoboxu (`photo`) je čtvercový výřez z jiné fotky, 508 × 508 px (dvojnásobek šířky boxu), uložený jako `static/images/prijmeni-jmeno-portret.jpg`. Zdrojová fotka se nemění a v repozitáři být nemusí.
+  Aby portréty vedle sebe působily stejně, mají všechny stejnou kompozici:
+  - temeno hlavy asi v 9 % výšky, oči ve 41 %, brada asi v 69 %,
+  - hlava vodorovně uprostřed.
+
+  Když fotka na takový výřez nestačí, použije se největší čtverec, který se do ní vejde.
 - Upozornění:
 
   ```markdown
