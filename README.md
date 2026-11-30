@@ -56,7 +56,7 @@ children:           # jen děti bez vlastní stránky; děti se stránkou se dop
 birthPlace: "[Česká Kamenice](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_Kamenice)"  # smí být odkaz
 deathPlace: Praha
 occupation: diplomat
-photo: Photo1500339.jpg # fotka do infoboxu ze static/images
+photo: mazac-emanuel-portret.jpg # čtvercová fotka do infoboxu ze static/images (508 × 508 px)
 mtDna: H1c3         # haploskupina mtDNA; osoba se objeví na stránce /mtdna/h1c3.html
 yDna: I-FT413013    # haploskupina Y-DNA; stránka /y-dna/i-ft413013.html
 isGenerated: true   # jen pro stránky vygenerované z GEDCOM

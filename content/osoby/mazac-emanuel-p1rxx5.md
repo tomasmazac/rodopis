@@ -8,7 +8,7 @@ birthPlace: "[Česká Kamenice](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_Ka
 deathDate: 1949-03-13
 deathPlace: "Valdštejnské náměstí 163, Praha"
 occupation: diplomat
-photo: Photo1500339.jpg
+photo: mazac-emanuel-portret.jpg
 father: bn9bff
 mother: q0r7kx
 yDna: I-FT413013

@@ -8,6 +8,7 @@ birthPlace: "Studenec 277"
 deathDate: 1950
 deathPlace: "Jilemnice"
 occupation: "podomní obchodnice"
+photo: laurichova-anna-portret.jpg
 father: hssgb8
 mother: c13ker
 ---
