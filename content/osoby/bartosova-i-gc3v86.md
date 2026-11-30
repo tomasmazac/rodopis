@@ -3,8 +3,8 @@ id: gc3v86
 title: "I. Bartošová"
 firstName: "I."
 surname: "Bartošová"
-birth: 1854
-death: 1892
+birthDate: 1854
+deathDate: 1892
 isGenerated: true
 ---
 

@@ -3,7 +3,7 @@ id: mqp7wq
 title: 'Kateřina Škobisová (roz. Šinorová)'
 firstName: 'Kateřina'
 surname: 'Šinorová'
-birth: 1837
+birthDate: 1837
 father: ge54ky
 mother: "Kateřina Potůčková"
 ---

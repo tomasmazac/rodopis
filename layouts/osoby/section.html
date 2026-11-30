@@ -11,7 +11,7 @@
   {{- if hasPrefix (lower $surname) "ch" }}{{ $letter = "Ch" }}{{ end -}}
   {{- $letters = merge $letters (dict $letter ((index $letters $letter) | default slice | append $surname)) -}}
   {{- /* Same first name: older first; no birth year: last. */ -}}
-  {{- $entry := dict "key" (printf "%s %04d" .Params.firstName (int (.Params.birth | default 9999))) "page" . -}}
+  {{- $entry := dict "key" (printf "%s %04d" .Params.firstName (int ((partial "date.html" .Params.birthDate).year | default 9999))) "page" . -}}
   {{- $people = merge $people (dict $surname ((index $people $surname) | default slice | append $entry)) -}}
 {{- end -}}
 <article class="content">
@@ -26,7 +26,9 @@
       {{ $p := .page }}
       <li>
         <a href="{{ $p.RelPermalink }}">{{ $p.Params.surname }} {{ $p.Params.firstName }}</a>
-        {{ if or $p.Params.birth $p.Params.death }}<span class="lifespan">({{ $p.Params.birth | default "?" }}–{{ $p.Params.death | default "?" }})</span>{{ end }}
+        {{- $birth := (partial "date.html" $p.Params.birthDate).year }}
+        {{- $death := (partial "date.html" $p.Params.deathDate).year }}
+        {{ if or $birth $death }}<span class="lifespan">({{ $birth | default "?" }}–{{ $death | default "?" }})</span>{{ end }}
       </li>
       {{ end }}
     </ul>

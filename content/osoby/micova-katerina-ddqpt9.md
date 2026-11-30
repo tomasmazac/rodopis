@@ -3,7 +3,7 @@ id: ddqpt9
 title: "Kateřina Míčová"
 firstName: "Kateřina"
 surname: "Míčová"
-birth: 1851
+birthDate: 1851
 father: hrv9c6
 mother: rmqgjg
 isGenerated: true

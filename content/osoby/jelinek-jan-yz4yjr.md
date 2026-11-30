@@ -3,8 +3,8 @@ id: yz4yjr
 title: Jan Jelínek
 firstName: Jan
 surname: Jelínek
-birth: 1855
-death: 1901
+birthDate: 1855
+deathDate: 1901
 father: ywcc1q
 mother: x1cycv
 ---

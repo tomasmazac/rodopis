@@ -3,8 +3,8 @@ id: nntb94
 title: Růžena Hašlarová (roz. Marková)
 firstName: Růžena
 surname: Marková
-birth: 1897
-death: 1979
+birthDate: 1897
+deathDate: 1979
 father: kqnn1b
 mother: qvxqaj
 children:

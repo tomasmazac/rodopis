@@ -3,7 +3,7 @@ id: xqwvsh
 title: "Vojtěch Tax"
 firstName: "Vojtěch"
 surname: "Tax"
-birth: 1860
+birthDate: 1860
 father: h5we29
 mother: yjhtr3
 isGenerated: true

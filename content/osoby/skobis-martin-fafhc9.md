@@ -3,8 +3,8 @@ id: fafhc9
 title: 'Martin Škobis'
 firstName: 'Martin'
 surname: 'Škobis'
-birth: 1771
-death: 1806
+birthDate: 1771
+deathDate: 1806
 father: kd8t5p
 mother: "Anna N."
 ---

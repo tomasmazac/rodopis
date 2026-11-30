@@ -3,8 +3,8 @@ id: eaagv1
 title: "Karol Čanaky"
 firstName: "Karol"
 surname: "Čanaky"
-birth: 1965
-death: 2011
+birthDate: 1965
+deathDate: 2011
 father: "Čanaky, Ing."
 isGenerated: true
 ---

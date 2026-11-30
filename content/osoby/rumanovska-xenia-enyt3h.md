@@ -3,8 +3,8 @@ id: enyt3h
 title: "Xénia Rumanovská"
 firstName: "Xénia"
 surname: "Rumanovská"
-birth: 1942
-death: 1992
+birthDate: 1942
+deathDate: 1992
 father: "Rumanovský"
 mother: "Silvia Dolešová (?–?)"
 isGenerated: true

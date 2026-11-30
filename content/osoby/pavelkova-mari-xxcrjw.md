@@ -3,7 +3,7 @@ id: xxcrjw
 title: "Máří Pavelková"
 firstName: "Máří"
 surname: "Pavelková"
-birth: 1850
+birthDate: 1850
 father: bkq5y1
 mother: gt1shj
 isGenerated: true

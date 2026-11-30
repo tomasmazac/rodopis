@@ -3,8 +3,8 @@ id: zxwdsz
 title: Alois Mazač
 firstName: Alois
 surname: Mazač
-birth: 1906
-death: 1983
+birthDate: 1906
+deathDate: 1983
 father: bn9bff
 mother: q53qkp
 yDna: I-FT413013

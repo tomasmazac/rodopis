@@ -45,7 +45,7 @@
   {{- $year := "9999" -}}
   {{- $html := "" -}}
   {{- with .page -}}
-    {{- $year = printf "%04d" (int (.Params.birth | default 9999)) -}}
+    {{- $year = printf "%04d" (int ((partial "date.html" .Params.birthDate).year | default 9999)) -}}
     {{- $html = partial "person-link.html" (string .Params.id) -}}
   {{- else -}}
     {{- $year = index (findRESubmatch `\((\d{4})` .text 1) 0 1 | default "9999" -}}
@@ -72,7 +72,7 @@
 {{- /* Children with a page and those written as text, by birth year; the index keeps the written order for equal years. */ -}}
 {{- $children := slice -}}
 {{- range index $people.children (string $page.Params.id) -}}
-  {{- $children = $children | append (dict "key" (printf "%04d" (int (.Params.birth | default 9999))) "html" (partial "person-link.html" .Params.id)) -}}
+  {{- $children = $children | append (dict "key" (printf "%04d" (int ((partial "date.html" .Params.birthDate).year | default 9999))) "html" (partial "person-link.html" .Params.id)) -}}
 {{- end -}}
 {{- range $i, $text := $page.Params.children -}}
   {{- $year := index (findRESubmatch `\((\d{4})` $text 1) 0 1 | default "9999" -}}

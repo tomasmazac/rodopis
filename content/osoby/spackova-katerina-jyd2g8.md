@@ -3,8 +3,8 @@ id: jyd2g8
 title: "Kateřina Špačková"
 firstName: "Kateřina"
 surname: "Špačková"
-birth: 1778
-death: 1843
+birthDate: 1778
+deathDate: 1843
 isGenerated: true
 ---
 

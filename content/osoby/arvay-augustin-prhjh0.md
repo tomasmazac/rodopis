@@ -3,8 +3,8 @@ id: prhjh0
 title: "Augustín Arvay"
 firstName: "Augustín"
 surname: "Arvay"
-birth: 1890
-death: 1972
+birthDate: 1890
+deathDate: 1972
 father: sga11h
 mother: zq6xvb
 children:

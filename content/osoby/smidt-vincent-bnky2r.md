@@ -3,7 +3,7 @@ id: bnky2r
 title: "Vincent Smidt"
 firstName: "Vincent"
 surname: "Smidt"
-birth: 1833
+birthDate: 1833
 father: vxpjqf
 mother: bcfggd
 isGenerated: true

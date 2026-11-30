@@ -3,8 +3,8 @@ id: gqy4nd
 title: "Jozef Balla"
 firstName: "Jozef"
 surname: "Balla"
-birth: 1822
-death: 1883
+birthDate: 1822
+deathDate: 1883
 isGenerated: true
 ---
 

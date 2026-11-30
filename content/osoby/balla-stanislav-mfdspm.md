@@ -3,8 +3,8 @@ id: mfdspm
 title: Stanislav Balla
 firstName: Stanislav
 surname: Balla
-birth: 1895
-death: 1958
+birthDate: 1895
+deathDate: 1958
 father: fq6873
 mother: c18dj2
 children:

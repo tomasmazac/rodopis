@@ -3,8 +3,8 @@ id: pcsdsy
 title: Júlia Récka (roz. Ballová)
 firstName: Júlia
 surname: Ballová
-birth: 1937
-death: 2006
+birthDate: 1937
+deathDate: 2006
 father: mfdspm
 mother: vga2f0
 children:

@@ -3,8 +3,8 @@ id: qwc4fv
 title: "Jan Průšek"
 firstName: "Jan"
 surname: "Průšek"
-birth: 1760
-death: 1846
+birthDate: 1760
+deathDate: 1846
 father: srgg8d
 mother: zxq9wz
 isGenerated: true

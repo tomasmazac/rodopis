@@ -3,8 +3,8 @@ id: dd7q8d
 title: 'Anna Míčová (roz. Laurichová)'
 firstName: 'Anna'
 surname: 'Laurichová'
-birth: 1870
-death: 1950
+birthDate: 1870
+deathDate: 1950
 father: hssgb8
 mother: c13ker
 ---

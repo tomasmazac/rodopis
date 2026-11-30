@@ -3,8 +3,8 @@ id: j50k2t
 title: "Samuel Mansfeld"
 firstName: "Samuel"
 surname: "Mansfeld"
-birth: 1696
-death: 1761
+birthDate: 1696
+deathDate: 1761
 isGenerated: true
 ---
 

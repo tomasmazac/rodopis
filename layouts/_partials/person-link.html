@@ -5,8 +5,10 @@
   {{- /* Birth surname, as everywhere on the site, not the married name some titles carry. */ -}}
   {{- $name := printf "%s %s" (.Params.firstName | default "") (.Params.surname | default "") | strings.TrimSpace | default .Title -}}
   {{- $html := printf `<a href="%s">%s</a>` .RelPermalink (htmlEscape $name) -}}
-  {{- if or .Params.birth .Params.death -}}
-    {{- $html = printf "%s (%v–%v)" $html (.Params.birth | default "?") (.Params.death | default "?") -}}
+  {{- $birth := (partial "date.html" .Params.birthDate).year -}}
+  {{- $death := (partial "date.html" .Params.deathDate).year -}}
+  {{- if or $birth $death -}}
+    {{- $html = printf "%s (%v–%v)" $html ($birth | default "?") ($death | default "?") -}}
   {{- end -}}
   {{- return $html -}}
 {{- else -}}

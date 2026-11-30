@@ -3,8 +3,8 @@ id: mkzm31
 title: Martin Kišš
 firstName: Martin
 surname: Kišš
-birth: 1841
-death: 1927
+birthDate: 1841
+deathDate: 1927
 father: "Imrich Kišš (1809–?)"
 mother: "Alžběta Lány (1812–?)"
 ---

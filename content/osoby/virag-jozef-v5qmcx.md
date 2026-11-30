@@ -3,8 +3,8 @@ id: v5qmcx
 title: "Jozef Virág"
 firstName: "Jozef"
 surname: "Virág"
-birth: 1908
-death: 1991
+birthDate: 1908
+deathDate: 1991
 isGenerated: true
 ---
 

@@ -3,8 +3,8 @@ id: n10dxs
 title: "Veronika Nosálková"
 firstName: "Veronika"
 surname: "Nosálková"
-birth: 1809
-death: 1877
+birthDate: 1809
+deathDate: 1877
 father: h4cp25
 mother: tr15ev
 isGenerated: true

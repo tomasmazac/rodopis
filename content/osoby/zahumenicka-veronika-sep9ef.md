@@ -3,8 +3,8 @@ id: sep9ef
 title: "Veronika Zahumenická"
 firstName: "Veronika"
 surname: "Zahumenická"
-birth: 1893
-death: 1916
+birthDate: 1893
+deathDate: 1916
 isGenerated: true
 ---
 

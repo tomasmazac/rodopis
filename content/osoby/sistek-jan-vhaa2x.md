@@ -3,8 +3,8 @@ id: vhaa2x
 title: Jan Šístek
 firstName: Jan
 surname: Šístek
-birth: 1844
-death: 1921
+birthDate: 1844
+deathDate: 1921
 father: k8c2ga
 mother: japcnt
 ---

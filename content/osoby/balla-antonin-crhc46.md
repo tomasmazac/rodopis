@@ -3,8 +3,8 @@ id: crhc46
 title: "Antonín Balla"
 firstName: "Antonín"
 surname: "Balla"
-birth: 1892
-death: 1979
+birthDate: 1892
+deathDate: 1979
 isGenerated: true
 ---
 

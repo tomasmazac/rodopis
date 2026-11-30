@@ -3,8 +3,8 @@ id: cvm1fb
 title: "Josef Mansfeld"
 firstName: "Josef"
 surname: "Mansfeld"
-birth: 1796
-death: 1797
+birthDate: 1796
+deathDate: 1797
 father: brjebf
 mother: qeaayv
 isGenerated: true

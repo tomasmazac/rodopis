@@ -3,7 +3,7 @@ id: xw6mp4
 title: "Matilda Šmídová (Schmidt)"
 firstName: "Matilda"
 surname: "Šmídová (Schmidt)"
-birth: 1829
+birthDate: 1829
 father: vxpjqf
 mother: bcfggd
 isGenerated: true

@@ -3,8 +3,8 @@ id: rffctz
 title: "Stanislav Vlček"
 firstName: "Stanislav"
 surname: "Vlček"
-birth: 1909
-death: 1990
+birthDate: 1909
+deathDate: 1990
 isGenerated: true
 ---
 

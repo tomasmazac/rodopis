@@ -3,8 +3,8 @@ id: j6gr54
 title: "Štěpán Hradec"
 firstName: "Štěpán"
 surname: "Hradec"
-birth: 1872
-death: 1873
+birthDate: 1872
+deathDate: 1873
 mother: "Alžběta Hradcová (?–?)"
 isGenerated: true
 ---

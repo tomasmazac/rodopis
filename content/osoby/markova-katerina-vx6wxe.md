@@ -3,7 +3,7 @@ id: vx6wxe
 title: "Kateřina Marková"
 firstName: "Kateřina"
 surname: "Marková"
-birth: 1697
+birthDate: 1697
 father: "Daniel Marek (?–?)"
 mother: "Dorota (1671–1733)"
 isGenerated: true

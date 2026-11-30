@@ -3,8 +3,8 @@ id: jxfftf
 title: "Vincencie Škobisová"
 firstName: "Vincencie"
 surname: "Škobisová"
-birth: 1864
-death: 1864
+birthDate: 1864
+deathDate: 1864
 father: qdm4jy
 mother: qay3mw
 isGenerated: true

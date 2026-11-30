@@ -3,7 +3,7 @@ id: r8v7kx
 title: Aloisie Šotolová (roz. Šístková)
 firstName: Aloisie
 surname: Šístková
-birth: 1908
+birthDate: 1908
 father: nyr37g
 mother: ag201r
 children:

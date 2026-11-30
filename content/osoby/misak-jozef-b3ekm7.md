@@ -3,8 +3,8 @@ id: b3ekm7
 title: "Jozef Mišák"
 firstName: "Jozef"
 surname: "Mišák"
-birth: 1949
-death: 2007
+birthDate: 1949
+deathDate: 2007
 children:
   - "Jana Mišáková"
   - "Branislav"

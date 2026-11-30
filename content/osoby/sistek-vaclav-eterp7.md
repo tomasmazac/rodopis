@@ -3,7 +3,7 @@ id: eterp7
 title: "Václav Šístek"
 firstName: "Václav"
 surname: "Šístek"
-birth: 1874
+birthDate: 1874
 father: vhaa2x
 mother: zry8y3
 isGenerated: true

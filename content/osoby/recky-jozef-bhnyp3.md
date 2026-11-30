@@ -3,8 +3,8 @@ id: bhnyp3
 title: "Jozef Récky"
 firstName: "Jozef"
 surname: "Récky"
-birth: 1914
-death: 1962
+birthDate: 1914
+deathDate: 1962
 father: cw45z1
 mother: "Gizela Csingerová"
 children:

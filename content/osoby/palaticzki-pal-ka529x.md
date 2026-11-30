@@ -3,7 +3,7 @@ id: ka529x
 title: "Pal Palaticzki"
 firstName: "Pal"
 surname: "Palaticzki"
-birth: 1842
+birthDate: 1842
 father: ya4adv
 mother: m08jw6
 isGenerated: true

@@ -3,7 +3,7 @@ id: wjrncw
 title: "Aloysius Hollý"
 firstName: "Aloysius"
 surname: "Hollý"
-birth: 1804
+birthDate: 1804
 father: p7wc06
 mother: w9zbdg
 isGenerated: true

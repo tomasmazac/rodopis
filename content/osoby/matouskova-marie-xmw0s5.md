@@ -3,8 +3,8 @@ id: xmw0s5
 title: "Marie Matoušková"
 firstName: "Marie"
 surname: "Matoušková"
-birth: 1881
-death: 1958
+birthDate: 1881
+deathDate: 1958
 father: "František Matoušek (?–?)"
 mother: "Antonie Holubcová (?–?)"
 children:

@@ -3,8 +3,8 @@ id: vesa1y
 title: "Marie Konaříková"
 firstName: "Marie"
 surname: "Konaříková"
-birth: 1881
-death: 1965
+birthDate: 1881
+deathDate: 1965
 father: nzxzt7
 mother: stnjq8
 isGenerated: true

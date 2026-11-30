@@ -3,7 +3,7 @@ id: yj7crj
 title: "Barbora Bohuslavová"
 firstName: "Barbora"
 surname: "Bohuslavová"
-birth: 1811
+birthDate: 1811
 father: "Josef Bohuslav (?–?)"
 isGenerated: true
 ---

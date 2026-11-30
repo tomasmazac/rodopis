@@ -3,8 +3,8 @@ id: a4yw4y
 title: "Anna Pechová"
 firstName: "Anna"
 surname: "Pechová"
-birth: 1921
-death: 1996
+birthDate: 1921
+deathDate: 1996
 father: rpcdg9
 mother: "Anna Přenosilová (?–?)"
 children:

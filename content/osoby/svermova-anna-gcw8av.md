@@ -3,7 +3,7 @@ id: gcw8av
 title: "Anna Švermová"
 firstName: "Anna"
 surname: "Švermová"
-birth: 1849
+birthDate: 1849
 father: kfn14j
 mother: b01pz3
 isGenerated: true

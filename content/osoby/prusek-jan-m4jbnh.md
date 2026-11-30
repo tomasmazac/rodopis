@@ -3,7 +3,7 @@ id: m4jbnh
 title: "Jan Průšek"
 firstName: "Jan"
 surname: "Průšek"
-birth: 1822
+birthDate: 1822
 father: ma5dke
 mother: vpdn7t
 isGenerated: true

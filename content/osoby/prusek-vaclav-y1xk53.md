@@ -3,7 +3,7 @@ id: y1xk53
 title: "Václav Průšek"
 firstName: "Václav"
 surname: "Průšek"
-birth: 1860
+birthDate: 1860
 father: sm8gej
 mother: w2a05m
 isGenerated: true

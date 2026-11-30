@@ -3,8 +3,8 @@ id: t6z3y1
 title: "Štefan Balla"
 firstName: "Štefan"
 surname: "Balla"
-birth: 1932
-death: 2015
+birthDate: 1932
+deathDate: 2015
 father: mfdspm
 mother: vga2f0
 children:

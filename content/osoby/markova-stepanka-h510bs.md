@@ -3,7 +3,7 @@ id: h510bs
 title: Štěpánka Typltová (roz. Marková)
 firstName: Štěpánka
 surname: Marková
-birth: 1889
+birthDate: 1889
 father: kqnn1b
 mother: qvxqaj
 children:

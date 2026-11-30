@@ -3,8 +3,8 @@ id: cpxhha
 title: "Mária Chromá"
 firstName: "Mária"
 surname: "Chromá"
-birth: 1847
-death: 1847
+birthDate: 1847
+deathDate: 1847
 father: zrj10b
 mother: w0wgmv
 isGenerated: true

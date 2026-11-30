@@ -3,8 +3,8 @@ id: rwa7hf
 title: 'Božena Malhausová (rozená Řezáčová)'
 firstName: 'Božena'
 surname: 'Řezáčová'
-birth: 1912
-death: 1990
+birthDate: 1912
+deathDate: 1990
 father: yhk0y4
 mother: sjn48y
 children:

@@ -3,8 +3,8 @@ id: d0h929
 title: "František Tomsa"
 firstName: "František"
 surname: "Tomsa"
-birth: 1851
-death: 1852
+birthDate: 1851
+deathDate: 1852
 father: xh0gqz
 mother: p80pam
 mtDna: H1c3

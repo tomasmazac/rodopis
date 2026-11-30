@@ -3,7 +3,7 @@ id: aa4s4c
 title: "Josef Škobis"
 firstName: "Josef"
 surname: "Škobis"
-birth: 1877
+birthDate: 1877
 father: yr1v0k
 mother: mqp7wq
 isGenerated: true

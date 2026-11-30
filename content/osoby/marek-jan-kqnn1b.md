@@ -3,8 +3,8 @@ id: kqnn1b
 title: Jan Marek
 firstName: Jan
 surname: Marek
-birth: 1860
-death: 1934
+birthDate: 1860
+deathDate: 1934
 father: an1ke6
 mother: nfn0gj
 ---

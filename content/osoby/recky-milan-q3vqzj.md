@@ -3,8 +3,8 @@ id: q3vqzj
 title: "Milan Récky"
 firstName: "Milan"
 surname: "Récky"
-birth: 1926
-death: 1986
+birthDate: 1926
+deathDate: 1986
 father: vwzyys
 mother: q7n6jj
 children:

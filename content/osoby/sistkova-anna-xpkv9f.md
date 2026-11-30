@@ -3,8 +3,8 @@ id: xpkv9f
 title: Anna Míčová (roz. Šístková)
 firstName: Anna
 surname: Šístková
-birth: 1901
-death: 1983
+birthDate: 1901
+deathDate: 1983
 father: nyr37g
 mother: ag201r
 mtDna: H1c3

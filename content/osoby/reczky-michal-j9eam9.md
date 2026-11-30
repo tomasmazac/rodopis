@@ -3,7 +3,7 @@ id: j9eam9
 title: "Michal Reczky"
 firstName: "Michal"
 surname: "Reczky"
-death: 2020
+deathDate: 2020
 father: ktrzmw
 mother: "Margita Illešová"
 children:

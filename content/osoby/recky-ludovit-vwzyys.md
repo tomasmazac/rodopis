@@ -3,8 +3,8 @@ id: vwzyys
 title: Ľudovít Récky
 firstName: Ľudovít
 surname: Récky
-birth: 1887
-death: 1967
+birthDate: 1887
+deathDate: 1967
 father: vrpd0d
 mother: wff5vy
 yDna: R-Y5587

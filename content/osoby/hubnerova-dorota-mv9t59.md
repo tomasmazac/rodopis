@@ -3,7 +3,7 @@ id: mv9t59
 title: "Dorota Hübnerová"
 firstName: "Dorota"
 surname: "Hübnerová"
-birth: 1836
+birthDate: 1836
 father: rzk0v9
 mother: nbjnn2
 isGenerated: true

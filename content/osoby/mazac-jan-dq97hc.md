@@ -3,8 +3,8 @@ id: dq97hc
 title: Jan Mazač
 firstName: Jan
 surname: Mazač
-birth: 1891
-death: 1932
+birthDate: 1891
+deathDate: 1932
 father: bn9bff
 mother: q0r7kx
 yDna: I-FT413013

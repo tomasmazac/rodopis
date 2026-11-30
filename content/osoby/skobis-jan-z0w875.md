@@ -3,8 +3,8 @@ id: z0w875
 title: 'Jan Škobis'
 firstName: 'Jan'
 surname: 'Škobis'
-birth: 1804
-death: 1870
+birthDate: 1804
+deathDate: 1870
 father: fafhc9
 mother: xekxcs
 ---

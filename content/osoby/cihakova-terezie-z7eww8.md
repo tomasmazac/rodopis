@@ -3,7 +3,7 @@ id: z7eww8
 title: "Terezie Čiháková"
 firstName: "Terezie"
 surname: "Čiháková"
-birth: 1797
+birthDate: 1797
 father: r42rxt
 mother: jn9c8t
 isGenerated: true

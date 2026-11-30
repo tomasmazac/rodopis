@@ -3,8 +3,8 @@ id: gwwzjr
 title: "Michal Chromý"
 firstName: "Michal"
 surname: "Chromý"
-birth: 1897
-death: 1897
+birthDate: 1897
+deathDate: 1897
 father: dy0gka
 mother: m5cfsv
 mtDna: W6an

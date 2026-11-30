@@ -3,8 +3,8 @@ id: cw45z1
 title: "Ambróz Réczky"
 firstName: "Ambróz"
 surname: "Réczky"
-birth: 1881
-death: 1927
+birthDate: 1881
+deathDate: 1927
 father: vrpd0d
 mother: wff5vy
 children:

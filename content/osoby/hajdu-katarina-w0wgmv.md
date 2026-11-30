@@ -3,7 +3,7 @@ id: w0wgmv
 title: "Katarína Hajdu"
 firstName: "Katarína"
 surname: "Hajdu"
-birth: 1824
+birthDate: 1824
 isGenerated: true
 ---
 

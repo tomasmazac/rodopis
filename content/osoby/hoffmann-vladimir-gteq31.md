@@ -3,8 +3,8 @@ id: gteq31
 title: "Vladimír Hoffmann"
 firstName: "Vladimír"
 surname: "Hoffmann"
-birth: 1920
-death: 2011
+birthDate: 1920
+deathDate: 2011
 father: a2bw0d
 mother: vesa1y
 isGenerated: true

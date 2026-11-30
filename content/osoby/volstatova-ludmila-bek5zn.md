@@ -3,8 +3,8 @@ id: bek5zn
 title: "Ludmila Volštátová"
 firstName: "Ludmila"
 surname: "Volštátová"
-birth: 1929
-death: 2015
+birthDate: 1929
+deathDate: 2015
 father: "Josef Volštát (?–?)"
 mother: wywskm
 children:

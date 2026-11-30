@@ -3,8 +3,8 @@ id: znhdqn
 title: "Jakub Zeman"
 firstName: "Jakub"
 surname: "Zeman"
-birth: 1786
-death: 1786
+birthDate: 1786
+deathDate: 1786
 father: d29fp3
 mother: "Marie Homolková (?–?)"
 isGenerated: true

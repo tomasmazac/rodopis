@@ -3,8 +3,8 @@ id: pmnf27
 title: "Jan Řezáč"
 firstName: "Jan"
 surname: "Řezáč"
-birth: 1759
-death: 1806
+birthDate: 1759
+deathDate: 1806
 father: "Václav Řezáč"
 mother: "Anna (?–?)"
 children:

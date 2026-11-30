@@ -3,8 +3,8 @@ id: jkv5s2
 title: "Belko Vavrovič"
 firstName: "Belko"
 surname: "Vavrovič"
-birth: 1944
-death: 1945
+birthDate: 1944
+deathDate: 1945
 father: yjvmex
 isGenerated: true
 ---

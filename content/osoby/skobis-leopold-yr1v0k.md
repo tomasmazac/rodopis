@@ -3,7 +3,7 @@ id: yr1v0k
 title: 'Leopold Škobis'
 firstName: 'Leopold'
 surname: 'Škobis'
-birth: 1838
+birthDate: 1838
 father: z0w875
 mother: z3g6mh
 ---

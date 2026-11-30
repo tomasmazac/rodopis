@@ -3,7 +3,7 @@ id: ht4c5f
 title: "Lajos Rumanovski"
 firstName: "Lajos"
 surname: "Rumanovski"
-birth: 1883
+birthDate: 1883
 father: bhx1ps
 mother: avqkjv
 isGenerated: true

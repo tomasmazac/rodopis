@@ -3,8 +3,8 @@ id: gcp160
 title: "Jan Mazač"
 firstName: "Jan"
 surname: "Mazač"
-birth: 1949
-death: 2015
+birthDate: 1949
+deathDate: 2015
 father: cc22dy
 mother: m11n64
 children:

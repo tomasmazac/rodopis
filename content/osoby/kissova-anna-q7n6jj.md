@@ -3,8 +3,8 @@ id: q7n6jj
 title: Anna Récka (roz. Kiššová)
 firstName: Anna
 surname: Kiššová
-birth: 1903
-death: 1982
+birthDate: 1903
+deathDate: 1982
 father: k9z8f0
 mother: hsqha0
 ---

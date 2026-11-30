@@ -3,8 +3,8 @@ id: y1cach
 title: "Jozef Balla"
 firstName: "Jozef"
 surname: "Balla"
-birth: 1956
-death: 2024
+birthDate: 1956
+deathDate: 2024
 father: "Karol Balla (?–?)"
 mother: "Mária Hrebíčková (?–2019)"
 children:

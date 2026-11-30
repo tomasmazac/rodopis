@@ -3,8 +3,8 @@ id: x3f513
 title: "Jiřina Lešáková"
 firstName: "Jiřina"
 surname: "Lešáková"
-birth: 1942
-death: 2016
+birthDate: 1942
+deathDate: 2016
 father: "Lešák"
 children:
   - "Vávra"

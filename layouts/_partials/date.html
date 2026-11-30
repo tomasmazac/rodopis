@@ -1,0 +1,19 @@
+{{- /*
+  A birthDate / deathDate value: "1895", "1895-12" or "1895-12-18". YAML hands these over as a
+  number, text and a date, so all three are read back to the written form.
+  Returns iso, year, month and day (the last two 0 when unknown), invalid with a bad value,
+  or an empty dict when there is no value.
+*/ -}}
+{{- if not . }}{{ return dict }}{{ end -}}
+{{- $s := "" -}}
+{{- if strings.Contains (printf "%T" .) "time.Time" }}{{ $s = time.Format "2006-01-02" . }}{{ else }}{{ $s = string . }}{{ end -}}
+{{- with findRESubmatch `^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$` $s 1 -}}
+  {{- $m := index . 0 -}}
+  {{- $num := dict "year" (index $m 1) "month" (index $m 2) "day" (index $m 3) -}}
+  {{- $out := dict "iso" $s -}}
+  {{- range $k, $v := $num }}{{ $out = merge $out (dict $k (int (strings.TrimLeft "0" $v | default "0"))) }}{{ end -}}
+  {{- if or (gt $out.month 12) (gt $out.day 31) (and $out.day (not $out.month)) }}{{ return dict "invalid" $s }}{{ end -}}
+  {{- return $out -}}
+{{- else -}}
+  {{- return dict "invalid" $s -}}
+{{- end -}}

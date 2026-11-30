@@ -3,7 +3,7 @@ id: xjebm6
 title: "Jarmila Vojtěchovská"
 firstName: "Jarmila"
 surname: "Vojtěchovská"
-birth: 1905
+birthDate: 1905
 father: "Václav Vojtěchovský (?–?)"
 mother: "Alžběta Součková (?–?)"
 isGenerated: true

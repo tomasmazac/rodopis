@@ -3,8 +3,8 @@ id: z3sqqg
 title: "Josef Šverma"
 firstName: "Josef"
 surname: "Šverma"
-birth: 1759
-death: 1810
+birthDate: 1759
+deathDate: 1810
 father: vkpnmh
 mother: pae2c8
 children:

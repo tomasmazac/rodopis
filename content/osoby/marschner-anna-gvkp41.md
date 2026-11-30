@@ -3,7 +3,7 @@ id: gvkp41
 title: "Anna Marschner"
 firstName: "Anna"
 surname: "Marschner"
-birth: 1888
+birthDate: 1888
 father: x1axmr
 mother: knghts
 isGenerated: true

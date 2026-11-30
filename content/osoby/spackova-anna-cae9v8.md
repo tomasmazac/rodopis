@@ -3,8 +3,8 @@ id: cae9v8
 title: "Anna Špačková"
 firstName: "Anna"
 surname: "Špačková"
-birth: 1905
-death: 1988
+birthDate: 1905
+deathDate: 1988
 isGenerated: true
 ---
 

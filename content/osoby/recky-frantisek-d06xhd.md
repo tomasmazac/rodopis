@@ -3,8 +3,8 @@ id: d06xhd
 title: František Récky
 firstName: František
 surname: Récky
-birth: 1935
-death: 1990
+birthDate: 1935
+deathDate: 1990
 father: vwzyys
 mother: q7n6jj
 children:

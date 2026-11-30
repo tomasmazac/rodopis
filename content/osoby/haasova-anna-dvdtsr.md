@@ -3,8 +3,8 @@ id: dvdtsr
 title: "Anna Haasová"
 firstName: "Anna"
 surname: "Haasová"
-birth: 1755
-death: 1831
+birthDate: 1755
+deathDate: 1831
 isGenerated: true
 ---
 

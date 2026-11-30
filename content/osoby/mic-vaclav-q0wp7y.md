@@ -3,7 +3,7 @@ id: q0wp7y
 title: 'Václav Míč'
 firstName: 'Václav'
 surname: 'Míč'
-birth: 1865
+birthDate: 1865
 father: hrv9c6
 mother: rmqgjg
 ---

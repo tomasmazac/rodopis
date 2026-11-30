@@ -3,8 +3,8 @@ id: ktzcnx
 title: "Emília Ševčíková"
 firstName: "Emília"
 surname: "Ševčíková"
-birth: 1909
-death: 1989
+birthDate: 1909
+deathDate: 1989
 isGenerated: true
 ---
 

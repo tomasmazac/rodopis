@@ -3,8 +3,8 @@ id: m6tdbm
 title: "Václav Konařík"
 firstName: "Václav"
 surname: "Konařík"
-birth: 1798
-death: 1842
+birthDate: 1798
+deathDate: 1842
 father: "Václav Konařík"
 mother: "Rozina Konařík"
 isGenerated: true

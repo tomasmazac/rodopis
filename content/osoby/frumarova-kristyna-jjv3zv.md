@@ -3,7 +3,7 @@ id: jjv3zv
 title: "Kristýna Frumarová"
 firstName: "Kristýna"
 surname: "Frumarová"
-birth: 1862
+birthDate: 1862
 father: e9ymxv
 mother: "Anna Roeslerová (?–?)"
 isGenerated: true

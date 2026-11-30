@@ -3,7 +3,7 @@ id: ge54ky
 title: 'Václav Šinor'
 firstName: 'Václav'
 surname: 'Šinor'
-birth: 1803
+birthDate: 1803
 father: "Jan Šinor"
 mother: "Kateřina Nechvátalová"
 children:

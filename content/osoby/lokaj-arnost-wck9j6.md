@@ -3,7 +3,7 @@ id: wck9j6
 title: "Arnošt Lokaj"
 firstName: "Arnošt"
 surname: "Lokaj"
-birth: 1866
+birthDate: 1866
 father: "Václav Lokaj (?–?)"
 mother: "Alžběta Kulhánková (?–?)"
 isGenerated: true

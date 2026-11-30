@@ -3,8 +3,8 @@ id: ae2p63
 title: "Marie Patková"
 firstName: "Marie"
 surname: "Patková"
-birth: 1937
-death: 2018
+birthDate: 1937
+deathDate: 2018
 father: y21fxg
 mother: d2ktkr
 children:

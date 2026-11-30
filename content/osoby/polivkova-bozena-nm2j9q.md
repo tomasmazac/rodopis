@@ -3,8 +3,8 @@ id: nm2j9q
 title: "Božena Polívková"
 firstName: "Božena"
 surname: "Polívková"
-birth: 1893
-death: 1983
+birthDate: 1893
+deathDate: 1983
 father: threjf
 mother: nwgcqr
 isGenerated: true

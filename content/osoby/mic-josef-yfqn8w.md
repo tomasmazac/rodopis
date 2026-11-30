@@ -3,8 +3,8 @@ id: yfqn8w
 title: Josef Míč
 firstName: Josef
 surname: Míč
-birth: 1894
-death: 1979
+birthDate: 1894
+deathDate: 1979
 father: q0wp7y
 mother: dd7q8d
 ---

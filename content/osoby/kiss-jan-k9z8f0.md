@@ -3,8 +3,8 @@ id: k9z8f0
 title: Ján Kišš
 firstName: Ján
 surname: Kišš
-birth: 1873
-death: 1920
+birthDate: 1873
+deathDate: 1920
 father: mkzm31
 mother: r80rzn
 ---

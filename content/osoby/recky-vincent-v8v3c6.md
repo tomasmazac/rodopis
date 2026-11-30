@@ -3,8 +3,8 @@ id: v8v3c6
 title: "Vincent Récky"
 firstName: "Vincent"
 surname: "Récky"
-birth: 1942
-death: 2021
+birthDate: 1942
+deathDate: 2021
 father: vwzyys
 mother: q7n6jj
 children:

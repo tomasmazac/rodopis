@@ -3,8 +3,8 @@ id: earb97
 title: Augustin Konařík
 firstName: Augustin
 surname: Konařík
-birth: 1863
-death: 1929
+birthDate: 1863
+deathDate: 1929
 father: nzxzt7
 mother: stnjq8
 ---

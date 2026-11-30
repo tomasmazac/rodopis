@@ -3,8 +3,8 @@ id: vpdn7t
 title: "Anna Bartošová"
 firstName: "Anna"
 surname: "Bartošová"
-birth: 1786
-death: 1850
+birthDate: 1786
+deathDate: 1850
 isGenerated: true
 ---
 

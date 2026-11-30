@@ -3,8 +3,8 @@ id: jqqny6
 title: "Barbora Nechvátalová"
 firstName: "Barbora"
 surname: "Nechvátalová"
-birth: 1766
-death: 1830
+birthDate: 1766
+deathDate: 1830
 father: "Václav Nechvátal (?–?)"
 mother: "Kateřina N. (?–?)"
 children:

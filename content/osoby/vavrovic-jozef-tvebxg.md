@@ -3,8 +3,8 @@ id: tvebxg
 title: "Jozef Vavrovič"
 firstName: "Jozef"
 surname: "Vavrovič"
-birth: 1838
-death: 1908
+birthDate: 1838
+deathDate: 1908
 isGenerated: true
 ---
 

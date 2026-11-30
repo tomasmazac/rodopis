@@ -3,8 +3,8 @@ id: tajrax
 title: Marie Konaříková (roz. Šístková)
 firstName: Marie
 surname: Šístková
-birth: 1897
-death: 1949
+birthDate: 1897
+deathDate: 1949
 father: nyr37g
 mother: ag201r
 mtDna: H1c3

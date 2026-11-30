@@ -3,8 +3,8 @@ id: jrpv79
 title: Barbora Mazačová
 firstName: Barbora
 surname: Mazačová
-birth: 1822
-death: 1858
+birthDate: 1822
+deathDate: 1858
 father: qdjdep
 mother: jyd2g8
 ---

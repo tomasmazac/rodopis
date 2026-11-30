@@ -3,8 +3,8 @@ id: rgph3e
 title: "Zora Kišová"
 firstName: "Zora"
 surname: "Kišová"
-birth: 1894
-death: 1991
+birthDate: 1894
+deathDate: 1991
 isGenerated: true
 ---
 

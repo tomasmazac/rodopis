@@ -3,7 +3,7 @@ id: ye9hkg
 title: "Alžběta Jarošová"
 firstName: "Alžběta"
 surname: "Jarošová"
-birth: 1760
+birthDate: 1760
 isGenerated: true
 ---
 

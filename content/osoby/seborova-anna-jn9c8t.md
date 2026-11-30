@@ -3,8 +3,8 @@ id: jn9c8t
 title: "Anna Šeborová"
 firstName: "Anna"
 surname: "Šeborová"
-birth: 1771
-death: 1817
+birthDate: 1771
+deathDate: 1817
 father: "Antonín Šebor (?–?)"
 mother: "Terezie (?–?)"
 isGenerated: true

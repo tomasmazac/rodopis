@@ -3,8 +3,8 @@ id: rzpzmq
 title: "Sylvia Čanakyová"
 firstName: "Sylvia"
 surname: "Čanakyová"
-birth: 1907
-death: 1993
+birthDate: 1907
+deathDate: 1993
 father: tnvhpf
 mother: pyme3k
 children:

@@ -3,7 +3,7 @@ id: c5783v
 title: "Anna Kreibich"
 firstName: "Anna"
 surname: "Kreibich"
-birth: 1867
+birthDate: 1867
 isGenerated: true
 ---
 

@@ -3,8 +3,8 @@ id: m5cfsv
 title: Mária Chromá (roz. Záhumenická)
 firstName: Mária
 surname: Záhumenická
-birth: 1864
-death: 1947
+birthDate: 1864
+deathDate: 1947
 father: "Ján Zahumenický"
 mother: "Anna Barcsa"
 mtDna: W6an

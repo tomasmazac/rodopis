@@ -3,8 +3,8 @@ id: ykx3xx
 title: "Jan Škobis"
 firstName: "Jan"
 surname: "Škobis"
-birth: 1848
-death: 1853
+birthDate: 1848
+deathDate: 1853
 father: hsx1qd
 mother: acge48
 isGenerated: true

@@ -3,8 +3,8 @@ id: mjpf82
 title: "Jindřich Jäger"
 firstName: "Jindřich"
 surname: "Jäger"
-birth: 1928
-death: 1985
+birthDate: 1928
+deathDate: 1985
 father: k6thxt
 mother: crnw08
 children:

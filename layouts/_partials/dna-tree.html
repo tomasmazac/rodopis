@@ -3,9 +3,13 @@
 {{- $id := string $person.Params.id -}}
 {{- $people := partialCached "people.html" true -}}
 {{- $heirs := slice -}}
-{{- range sort (index $people.children $id | default slice) "Params.birth" -}}
-  {{- if and (in $.members (string .Params.id)) (eq (string (index .Params $.line)) $id) }}{{ $heirs = $heirs | append . }}{{ end -}}
+{{- $children := slice -}}
+{{- range $i, $c := index $people.children $id | default slice -}}
+  {{- $children = $children | append (dict "key" (printf "%s-%04d" ((partial "date.html" $c.Params.birthDate).iso | default "9999") $i) "page" $c) -}}
 {{- end -}}
+{{- range sort $children "key" -}}{{ with .page -}}
+  {{- if and (in $.members (string .Params.id)) (eq (string (index .Params $.line)) $id) }}{{ $heirs = $heirs | append . }}{{ end -}}
+{{- end }}{{ end -}}
 <li>{{ partial "person-link.html" $id | safeHTML }}
 {{- with $heirs }}
 <ul>

@@ -3,8 +3,8 @@ id: wd38ge
 title: "František Vavrovič"
 firstName: "František"
 surname: "Vavrovič"
-birth: 1895
-death: 1982
+birthDate: 1895
+deathDate: 1982
 father: rxh11h
 mother: ewzk37
 isGenerated: true

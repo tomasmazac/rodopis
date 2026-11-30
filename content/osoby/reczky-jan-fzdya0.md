@@ -3,8 +3,8 @@ id: fzdya0
 title: "Ján Réczky"
 firstName: "Ján"
 surname: "Réczky"
-birth: 1876
-death: 1941
+birthDate: 1876
+deathDate: 1941
 father: vrpd0d
 mother: wff5vy
 children:

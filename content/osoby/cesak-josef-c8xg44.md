@@ -3,8 +3,8 @@ id: c8xg44
 title: "Josef Česák"
 firstName: "Josef"
 surname: "Česák"
-birth: 1875
-death: 1950
+birthDate: 1875
+deathDate: 1950
 children:
   - "Česáková"
 isGenerated: true

@@ -3,8 +3,8 @@ id: ag201r
 title: Marie Šístková (roz. Pavelková)
 firstName: Marie
 surname: Pavelková
-birth: 1872
-death: 1947
+birthDate: 1872
+deathDate: 1947
 father: xs41mb
 mother: jxfjqz
 mtDna: H1c3

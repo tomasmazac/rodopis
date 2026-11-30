@@ -3,7 +3,7 @@ id: b61j29
 title: "Anna Marschner"
 firstName: "Anna"
 surname: "Marschner"
-death: 1958
+deathDate: 1958
 father: bnjvcz
 mother: tkf1db
 children:

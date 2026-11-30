@@ -3,7 +3,7 @@ id: hwz30y
 title: "Antonín Vávra"
 firstName: "Antonín"
 surname: "Vávra"
-birth: 1893
+birthDate: 1893
 father: "Josef Vávra (?–?)"
 mother: "Antonie Bartošová (?–?)"
 isGenerated: true

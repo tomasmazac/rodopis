@@ -3,8 +3,8 @@ id: nyr37g
 title: František Šístek
 firstName: František
 surname: Šístek
-birth: 1872
-death: 1944
+birthDate: 1872
+deathDate: 1944
 father: vhaa2x
 mother: zry8y3
 ---

@@ -3,8 +3,8 @@ id: h7kgky
 title: "František Konařík"
 firstName: "František"
 surname: "Konařík"
-birth: 1864
-death: 1914
+birthDate: 1864
+deathDate: 1914
 father: nzxzt7
 mother: stnjq8
 children:

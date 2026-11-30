@@ -3,8 +3,8 @@ id: mfhna2
 title: "Josef Volštát"
 firstName: "Josef"
 surname: "Volštát"
-birth: 1927
-death: 2011
+birthDate: 1927
+deathDate: 2011
 father: "Josef Volštát (?–?)"
 mother: wywskm
 children:

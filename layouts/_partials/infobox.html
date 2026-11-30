@@ -9,58 +9,40 @@
 {{- $months := slice "ledna" "února" "března" "dubna" "května" "června" "července" "srpna" "září" "října" "listopadu" "prosince" -}}
 {{- $monthsNom := slice "leden" "únor" "březen" "duben" "květen" "červen" "červenec" "srpen" "září" "říjen" "listopad" "prosinec" -}}
 
-{{- $dates := dict -}}
-{{- range $field, $yearField := dict "birthDate" "birth" "deathDate" "death" -}}
-  {{- with index $p $field -}}
-    {{- /* YAML reads an unquoted 1895-12-18 as a date, a quoted one as text. */ -}}
-    {{- $s := "" -}}
-    {{- if strings.Contains (printf "%T" .) "time.Time" }}{{ $s = time.Format "2006-01-02" . }}{{ else }}{{ $s = string . }}{{ end -}}
-    {{- $m := findRESubmatch `^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$` $s 1 -}}
-    {{- if not $m }}{{ errorf "%s: %s má tvar RRRR-MM-DD nebo RRRR-MM, ne %q" $page.File.Path $field $s }}{{ end -}}
-    {{- $m = index $m 0 -}}
-    {{- $y := int (index $m 1) -}}
-    {{- with index $p $yearField -}}
-      {{- if ne (int .) $y }}{{ errorf "%s: rok v %s (%d) nesouhlasí s %s (%v)" $page.File.Path $field $y $yearField . }}{{ end -}}
-    {{- end -}}
-    {{- $text := string $y -}}
-    {{- $mo := index $m 2 -}}
-    {{- $d := index $m 3 -}}
-    {{- if $d -}}
-      {{- $text = printf "%d. %s %d" (int (strings.TrimLeft "0" $d)) (index $months (sub (int (strings.TrimLeft "0" $mo)) 1)) $y -}}
-    {{- else if $mo -}}
-      {{- $text = printf "%s %d" (index $monthsNom (sub (int (strings.TrimLeft "0" $mo)) 1)) $y -}}
-    {{- end -}}
-    {{- $dates = merge $dates (dict $field (dict "text" $text "full" (and $d true) "iso" $s)) -}}
+{{- $b := partial "date.html" $p.birthDate -}}
+{{- $d := partial "date.html" $p.deathDate -}}
+{{- $text := dict -}}
+{{- range $field, $v := dict "birth" $b "death" $d -}}
+  {{- with $v.year -}}
+    {{- $t := string . -}}
+    {{- if $v.day }}{{ $t = printf "%d. %s %d" $v.day (index $months (sub $v.month 1)) . }}{{ else if $v.month }}{{ $t = printf "%s %d" (index $monthsNom (sub $v.month 1)) . }}{{ end -}}
+    {{- $text = merge $text (dict $field $t) -}}
   {{- end -}}
 {{- end -}}
 
 {{- /* Age is exact only from two full dates; from years alone it can be off by one. */ -}}
 {{- $age := "" -}}
-{{- $bd := index $dates "birthDate" -}}
-{{- $dd := index $dates "deathDate" -}}
-{{- if and $bd $dd $bd.full $dd.full -}}
-  {{- $b := time.AsTime $bd.iso -}}
-  {{- $d := time.AsTime $dd.iso -}}
-  {{- $n := sub $d.Year $b.Year -}}
-  {{- if lt (time.Format "0102" $d) (time.Format "0102" $b) }}{{ $n = sub $n 1 }}{{ end -}}
-  {{- $age = printf "%d %s" $n (cond (eq $n 1) "rok" (cond (and (ge $n 2) (le $n 4)) "roky" "let")) -}}
-{{- else if and $p.birth $p.death -}}
-  {{- $n := sub (int $p.death) (int $p.birth) -}}
+{{- if and $b.year $d.year -}}
+  {{- $n := sub $d.year $b.year -}}
+  {{- $exact := and $b.day $d.day -}}
+  {{- if and $exact (lt (add (mul $d.month 100) $d.day) (add (mul $b.month 100) $b.day)) }}{{ $n = sub $n 1 }}{{ end -}}
+  {{- $unit := cond (eq $n 1) "rok" (cond (and (ge $n 2) (le $n 4)) "roky" "let") -}}
   {{- if eq $n 0 -}}
     {{- $age = "méně než rok" -}}
+  {{- else if and $exact (gt $n 0) -}}
+    {{- $age = printf "%d %s" $n $unit -}}
   {{- else if gt $n 0 -}}
-    {{- $age = printf "%d–%d %s" (sub $n 1) $n (cond (eq $n 1) "rok" (cond (and (ge $n 2) (le $n 4)) "roky" "let")) -}}
+    {{- $age = printf "%d–%d %s" (sub $n 1) $n $unit -}}
   {{- end -}}
 {{- end -}}
 
 {{- $rows := slice -}}
-{{- range $label, $keys := dict "1Narození" (slice "birthDate" "birth" "birthPlace") "2Úmrtí" (slice "deathDate" "death" "deathPlace") -}}
-  {{- $when := "" -}}
-  {{- with index $dates (index $keys 0) }}{{ $when = .text }}{{ else }}{{ with index $p (index $keys 1) }}{{ $when = string . }}{{ end }}{{ end -}}
+{{- range $label, $keys := dict "1Narození" (slice "birth" "birthPlace") "2Úmrtí" (slice "death" "deathPlace") -}}
+  {{- $when := index $text (index $keys 0) | default "" -}}
   {{- $where := "" -}}
-  {{- with index $p (index $keys 2) }}{{ $where = $page.RenderString . | string }}{{ end -}}
+  {{- with index $p (index $keys 1) }}{{ $where = $page.RenderString . | string }}{{ end -}}
   {{- $cell := cond (and $when $where) (printf "%s<br>%s" $when $where) (printf "%s%s" $when $where) -}}
-  {{- if and (eq (index $keys 1) "death") $age $cell }}{{ $cell = printf "%s<br>(%s)" $cell $age }}{{ end -}}
+  {{- if and (eq (index $keys 0) "death") $age $cell }}{{ $cell = printf "%s<br>(%s)" $cell $age }}{{ end -}}
   {{- with $cell }}{{ $rows = $rows | append (dict "label" (substr $label 1) "html" .) }}{{ end -}}
 {{- end -}}
 {{- with $p.occupation }}{{ $rows = $rows | append (dict "label" "Povolání" "html" ($page.RenderString . | string)) }}{{ end -}}

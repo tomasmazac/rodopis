@@ -3,8 +3,8 @@ id: p46ha9
 title: "Juraj Réczky"
 firstName: "Juraj"
 surname: "Réczky"
-birth: 1924
-death: 1997
+birthDate: 1924
+deathDate: 1997
 father: fgxzfr
 mother: g5aa6r
 children:

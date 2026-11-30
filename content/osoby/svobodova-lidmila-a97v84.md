@@ -3,8 +3,8 @@ id: a97v84
 title: "Lidmila Svobodová"
 firstName: "Lidmila"
 surname: "Svobodová"
-birth: 1800
-death: 1866
+birthDate: 1800
+deathDate: 1866
 father: "František Svoboda"
 mother: "Barbora"
 isGenerated: true

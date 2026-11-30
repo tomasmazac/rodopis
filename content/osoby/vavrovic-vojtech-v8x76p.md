@@ -3,7 +3,7 @@ id: v8x76p
 title: "Vojtech Vavrovič"
 firstName: "Vojtech"
 surname: "Vavrovič"
-death: 1945
+deathDate: 1945
 father: yjvmex
 mother: ""
 isGenerated: true

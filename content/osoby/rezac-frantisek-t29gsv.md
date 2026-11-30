@@ -3,8 +3,8 @@ id: t29gsv
 title: 'František Řezáč'
 firstName: 'František'
 surname: 'Řezáč'
-birth: 1838
-death: 1909
+birthDate: 1838
+deathDate: 1909
 father: y9krpf
 mother: n10dxs
 ---

@@ -29,6 +29,13 @@
       {{- errorf "%s: v children je id %q; dítě se stránkou se nezapisuje, doplní se samo podle father/mother" $page.File.Path . -}}
     {{- end -}}
   {{- end -}}
+  {{- /* Older imports wrote the year alone; the template would silently show nothing. */ -}}
+  {{- range $old, $new := dict "birth" "birthDate" "death" "deathDate" -}}
+    {{- if isset $page.Params $old }}{{ errorf "%s: pole %s se už nepoužívá, zapiš ho jako %s" $page.File.Path $old $new }}{{ end -}}
+    {{- with (partial "date.html" (index $page.Params $new)).invalid -}}
+      {{- errorf "%s: %s má tvar RRRR, RRRR-MM nebo RRRR-MM-DD, ne %q" $page.File.Path $new . -}}
+    {{- end -}}
+  {{- end -}}
 {{- end -}}
 {{- range where site.RegularPages "Section" "hroby" -}}
   {{- $grave := . -}}

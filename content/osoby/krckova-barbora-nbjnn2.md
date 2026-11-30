@@ -3,7 +3,7 @@ id: nbjnn2
 title: "Barbora Krčková"
 firstName: "Barbora"
 surname: "Krčková"
-birth: 1798
+birthDate: 1798
 father: bzdsvk
 mother: "Kateřina Muncová (?–1836)"
 isGenerated: true

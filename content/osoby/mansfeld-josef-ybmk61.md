@@ -3,8 +3,8 @@ id: ybmk61
 title: "Josef Mansfeld"
 firstName: "Josef"
 surname: "Mansfeld"
-birth: 1731
-death: 1782
+birthDate: 1731
+deathDate: 1782
 father: j50k2t
 mother: "Kateřina (1700–1772)"
 isGenerated: true

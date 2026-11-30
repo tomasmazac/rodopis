@@ -3,7 +3,7 @@ id: sg0q9z
 title: "Anežka Šístková"
 firstName: "Anežka"
 surname: "Šístková"
-birth: 1878
+birthDate: 1878
 father: vhaa2x
 mother: zry8y3
 isGenerated: true

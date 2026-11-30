@@ -3,8 +3,8 @@ id: mhtywv
 title: "Martin Vítek"
 firstName: "Martin"
 surname: "Vítek"
-birth: 1756
-death: 1811
+birthDate: 1756
+deathDate: 1811
 isGenerated: true
 ---
 

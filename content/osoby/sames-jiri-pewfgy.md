@@ -3,8 +3,8 @@ id: pewfgy
 title: "Jiří Sameš"
 firstName: "Jiří"
 surname: "Sameš"
-birth: 1653
-death: 1715
+birthDate: 1653
+deathDate: 1715
 isGenerated: true
 ---
 

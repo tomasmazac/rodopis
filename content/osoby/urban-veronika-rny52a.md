@@ -3,8 +3,8 @@ id: rny52a
 title: "Veronika Urban"
 firstName: "Veronika"
 surname: "Urban"
-birth: 1798
-death: 1870
+birthDate: 1798
+deathDate: 1870
 isGenerated: true
 ---
 

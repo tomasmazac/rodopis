@@ -3,8 +3,8 @@ id: rhhv74
 title: "Jarmila Polívková"
 firstName: "Jarmila"
 surname: "Polívková"
-birth: 1926
-death: 2014
+birthDate: 1926
+deathDate: 2014
 father: yz89y2
 mother: "Františka"
 children:

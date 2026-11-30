@@ -3,7 +3,7 @@ id: an1ke6
 title: 'Jan Marek'
 firstName: 'Jan'
 surname: 'Marek'
-birth: 1825
+birthDate: 1825
 father: mpfbmj
 mother: gb6k1x
 ---

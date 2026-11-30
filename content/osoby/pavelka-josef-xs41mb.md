@@ -3,8 +3,8 @@ id: xs41mb
 title:  Josef Pavelka
 firstName: Josef
 surname: Pavelka
-birth: 1843
-death: 1929
+birthDate: 1843
+deathDate: 1929
 father: bkq5y1
 mother: gt1shj
 ---

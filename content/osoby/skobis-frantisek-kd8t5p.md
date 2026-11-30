@@ -3,8 +3,8 @@ id: kd8t5p
 title: "František Škobis"
 firstName: "František"
 surname: "Škobis"
-birth: 1730
-death: 1801
+birthDate: 1730
+deathDate: 1801
 isGenerated: true
 ---
 

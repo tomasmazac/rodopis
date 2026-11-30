@@ -3,8 +3,8 @@ id: njn5eh
 title: "Josef Schmidt"
 firstName: "Josef"
 surname: "Schmidt"
-birth: 1831
-death: 1832
+birthDate: 1831
+deathDate: 1832
 father: vxpjqf
 mother: bcfggd
 isGenerated: true

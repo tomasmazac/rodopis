@@ -13,9 +13,11 @@
   <h1>Haploskupina {{ partial "dna-label.html" $taxonomy }} {{ .Title }}</h1>
   <p>{{ if eq $taxonomy "mtdna" }}Mitochondriální DNA dědí od matky všechny její děti, dál ji ale předávají jen dcery.{{ else }}Chromozom Y dědí syn od otce.{{ end }}</p>
   <ul class="dna-tree">
-    {{- range sort $roots "Params.birth" }}
+    {{- $sorted := slice }}
+    {{- range $i, $p := $roots }}{{ $sorted = $sorted | append (dict "key" (printf "%s-%04d" ((partial "date.html" $p.Params.birthDate).iso | default "9999") $i) "page" $p) }}{{ end }}
+    {{- range sort $sorted "key" }}{{ with .page }}
     {{ partial "dna-tree.html" (dict "person" . "line" $line "members" $members) }}
-    {{- end }}
+    {{- end }}{{ end }}
   </ul>
 </article>
 <hr>

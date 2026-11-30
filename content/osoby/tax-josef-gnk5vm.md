@@ -3,7 +3,7 @@ id: gnk5vm
 title: "Josef Tax"
 firstName: "Josef"
 surname: "Tax"
-birth: 1858
+birthDate: 1858
 father: h5we29
 mother: yjhtr3
 isGenerated: true

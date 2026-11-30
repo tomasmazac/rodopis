@@ -3,8 +3,8 @@ id: t9n4mz
 title: Bedřich Konařík
 firstName: Bedřich
 surname: Konařík
-birth: 1878
-death: 1944
+birthDate: 1878
+deathDate: 1944
 father: nzxzt7
 mother: stnjq8
 ---

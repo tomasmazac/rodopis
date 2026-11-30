@@ -3,8 +3,8 @@ id: f6pzgn
 title: "Pavol Šíma"
 firstName: "Pavol"
 surname: "Šíma"
-birth: 1939
-death: 2010
+birthDate: 1939
+deathDate: 2010
 isGenerated: true
 ---
 

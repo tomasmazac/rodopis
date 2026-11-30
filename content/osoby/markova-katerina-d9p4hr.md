@@ -3,7 +3,7 @@ id: d9p4hr
 title: "Kateřina Marková"
 firstName: "Kateřina"
 surname: "Marková"
-birth: 1858
+birthDate: 1858
 father: an1ke6
 mother: nfn0gj
 isGenerated: true

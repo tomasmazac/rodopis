@@ -3,7 +3,7 @@ id: nxm00g
 title: "Alžběta Ballová"
 firstName: "Alžběta"
 surname: "Ballová"
-birth: 1848
+birthDate: 1848
 father: gqy4nd
 mother: gen66m
 isGenerated: true

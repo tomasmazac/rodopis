@@ -22,7 +22,7 @@
 {{- end -}}
 {{- $index := slice -}}
 {{- range site.RegularPages -}}
-  {{- $item := dict "t" (cond (eq .Section "hroby") (printf "Hrob: %s, %s" (partial "grave-title.html" .) .Params.town) .Title) "b" .Params.birth "d" .Params.death "u" (strings.TrimPrefix "/" .RelPermalink) -}}
+  {{- $item := dict "t" (cond (eq .Section "hroby") (printf "Hrob: %s, %s" (partial "grave-title.html" .) .Params.town) .Title) "b" (partial "date.html" .Params.birthDate).year "d" (partial "date.html" .Params.deathDate).year "u" (strings.TrimPrefix "/" .RelPermalink) -}}
   {{- if and (eq .Section "osoby") (index $ancestors (string .Params.id)) }}{{ $item = merge $item (dict "a" 1) }}{{ end -}}
   {{- $index = $index | append $item -}}
 {{- end -}}

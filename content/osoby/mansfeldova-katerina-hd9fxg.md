@@ -3,7 +3,7 @@ id: hd9fxg
 title: "Kateřina Mansfeldová"
 firstName: "Kateřina"
 surname: "Mansfeldová"
-birth: 1798
+birthDate: 1798
 father: brjebf
 mother: qeaayv
 isGenerated: true

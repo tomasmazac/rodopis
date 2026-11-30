@@ -3,8 +3,8 @@ id: vqmjqs
 title: "Dorota Mansfeldová"
 firstName: "Dorota"
 surname: "Mansfeldová"
-birth: 1801
-death: 1872
+birthDate: 1801
+deathDate: 1872
 father: brjebf
 mother: qeaayv
 isGenerated: true

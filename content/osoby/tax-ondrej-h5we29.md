@@ -3,8 +3,8 @@ id: h5we29
 title: "Ondřej Tax"
 firstName: "Ondřej"
 surname: "Tax"
-birth: 1848
-death: 1910
+birthDate: 1848
+deathDate: 1910
 isGenerated: true
 ---
 

@@ -3,8 +3,8 @@ id: mhv6mz
 title: Josef Řezáč
 firstName: Josef
 surname: Řezáč
-birth: 1936
-death: 2013
+birthDate: 1936
+deathDate: 2013
 mother: rwa7hf
 children:
   - "Soňa Foitová"

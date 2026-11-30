@@ -3,7 +3,7 @@ id: jpb0wj
 title: "Jozef Kaiser"
 firstName: "Jozef"
 surname: "Kaiser"
-birth: 1857
+birthDate: 1857
 isGenerated: true
 ---
 

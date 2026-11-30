@@ -3,7 +3,7 @@ id: hwy116
 title: "František Remess"
 firstName: "František"
 surname: "Remess"
-birth: 1820
+birthDate: 1820
 isGenerated: true
 ---
 

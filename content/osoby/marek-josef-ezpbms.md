@@ -3,7 +3,7 @@ id: ezpbms
 title: Josef Marek
 firstName: Josef
 surname: Marek
-birth: 1891
+birthDate: 1891
 father: kqnn1b
 mother: qvxqaj
 ---

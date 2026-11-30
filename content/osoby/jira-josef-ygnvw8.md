@@ -3,8 +3,8 @@ id: ygnvw8
 title: "Josef Jíra"
 firstName: "Josef"
 surname: "Jíra"
-birth: 1931
-death: 2011
+birthDate: 1931
+deathDate: 2011
 father: pxsc55
 mother: f2cj28
 children:

@@ -3,7 +3,7 @@ id: ynbv48
 title: "Veronika Velebová"
 firstName: "Veronika"
 surname: "Velebová"
-birth: 1861
+birthDate: 1861
 father: yf5s2q
 mother: p53m11
 isGenerated: true

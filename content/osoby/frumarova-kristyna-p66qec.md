@@ -3,7 +3,7 @@ id: p66qec
 title: "Kristýna Frumarová"
 firstName: "Kristýna"
 surname: "Frumarová"
-birth: 1835
+birthDate: 1835
 father: vbgg4d
 mother: zm9xaa
 isGenerated: true

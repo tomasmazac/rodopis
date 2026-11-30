@@ -3,8 +3,8 @@ id: fpxs4k
 title: "Jozef Récky"
 firstName: "Jozef"
 surname: "Récky"
-birth: 1932
-death: 1977
+birthDate: 1932
+deathDate: 1977
 father: vwzyys
 mother: q7n6jj
 children:

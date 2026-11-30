@@ -3,8 +3,8 @@ id: pt81sq
 title: "Anna Filová"
 firstName: "Anna"
 surname: "Filová"
-birth: 1769
-death: 1819
+birthDate: 1769
+deathDate: 1819
 isGenerated: true
 ---
 

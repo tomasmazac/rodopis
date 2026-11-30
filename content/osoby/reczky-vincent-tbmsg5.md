@@ -3,8 +3,8 @@ id: tbmsg5
 title: "Vincent Réczky"
 firstName: "Vincent"
 surname: "Réczky"
-birth: 1878
-death: 1932
+birthDate: 1878
+deathDate: 1932
 father: vrpd0d
 mother: wff5vy
 children:
