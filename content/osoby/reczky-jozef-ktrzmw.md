@@ -3,7 +3,7 @@ id: ktrzmw
 title: "Jozef Réczky"
 firstName: "Jozef"
 surname: "Réczky"
-birthDate: 1911
+birthDate: 1911-02-26
 father: fgxzfr
 mother: g5aa6r
 children:

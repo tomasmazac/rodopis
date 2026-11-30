@@ -3,8 +3,11 @@ id: t29gsv
 title: 'František Řezáč'
 firstName: 'František'
 surname: 'Řezáč'
-birthDate: 1838
-deathDate: 1909
+birthDate: 1838-07-18
+birthPlace: "Kosmonosy 89"
+deathDate: 1909-07-10
+deathPlace: "Kosmonosy 297"
+occupation: "nádeník"
 father: y9krpf
 mother: n10dxs
 ---

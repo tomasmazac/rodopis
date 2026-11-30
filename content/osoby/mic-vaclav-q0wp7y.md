@@ -3,7 +3,9 @@ id: q0wp7y
 title: 'Václav Míč'
 firstName: 'Václav'
 surname: 'Míč'
-birthDate: 1865
+birthDate: 1865-07-09
+birthPlace: "Brodce 99"
+occupation: "obchodník, Obuvník"
 father: hrv9c6
 mother: rmqgjg
 ---

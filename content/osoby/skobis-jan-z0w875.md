@@ -3,8 +3,11 @@ id: z0w875
 title: 'Jan Škobis'
 firstName: 'Jan'
 surname: 'Škobis'
-birthDate: 1804
-deathDate: 1870
+birthDate: 1804-05-14
+birthPlace: "Jílové 32"
+deathDate: 1870-09-23
+deathPlace: "Jílové 202"
+occupation: "hostinský, měšťan z Jílovéhoč.14, hostinský č.202, mistr ševcovský z Jílového"
 father: fafhc9
 mother: xekxcs
 ---

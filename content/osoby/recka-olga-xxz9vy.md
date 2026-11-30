@@ -3,8 +3,9 @@ id: xxz9vy
 title: "Oľga Récka"
 firstName: "Oľga"
 surname: "Récka"
-birthDate: 1961
-deathDate: 2018
+birthDate: 1961-02-10
+deathDate: 2018-03-01
+deathPlace: "Slovensko"
 father: d06xhd
 mother: pcsdsy
 children:

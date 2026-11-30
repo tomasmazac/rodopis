@@ -3,7 +3,8 @@ id: y1y80h
 title: Jan Marek
 firstName: Jan
 surname: Marek
-birthDate: 1888
+birthDate: 1888-04-16
+birthPlace: "Podhrádí čp. 6"
 father: kqnn1b
 mother: qvxqaj
 ---

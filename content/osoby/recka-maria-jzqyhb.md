@@ -3,8 +3,8 @@ id: jzqyhb
 title: "Mária Récka"
 firstName: "Mária"
 surname: "Récka"
-birthDate: 1938
-deathDate: 2017
+birthDate: 1938-05-17
+deathDate: 2017-10-23
 father: vwzyys
 mother: q7n6jj
 children:

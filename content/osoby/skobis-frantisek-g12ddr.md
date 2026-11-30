@@ -3,8 +3,11 @@ id: g12ddr
 title: "František Škobis"
 firstName: "František"
 surname: "Škobis"
-birthDate: 1834
-deathDate: 1868
+birthDate: 1834-09-06
+birthPlace: "Jílové 16"
+deathDate: 1868-11-28
+deathPlace: "Jílové 167"
+occupation: "enk z Jlovho .14"
 father: z0w875
 mother: z3g6mh
 isGenerated: true

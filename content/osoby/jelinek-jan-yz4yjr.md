@@ -3,8 +3,10 @@ id: yz4yjr
 title: Jan Jelínek
 firstName: Jan
 surname: Jelínek
-birthDate: 1855
-deathDate: 1901
+birthDate: 1855-09-27
+birthPlace: "Skalsko 20"
+deathDate: 1901-09-05
+deathPlace: "Skalsko čp. 75"
 father: ywcc1q
 mother: x1cycv
 ---

@@ -3,8 +3,9 @@ id: n7d0h3
 title: Ludvík Konařík
 firstName: Ludvík
 surname: Konařík
-birthDate: 1883
-deathDate: 1949
+birthDate: 1883-07-10
+birthPlace: "Halenkov čp. 13"
+deathDate: 1949-04-19
 father: nzxzt7
 mother: stnjq8
 ---

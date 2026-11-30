@@ -4,7 +4,9 @@ title: "Václav Rob"
 firstName: "Václav"
 surname: "Rob"
 birthDate: 1687
-deathDate: 1767
+birthPlace: "Nový Bydžov"
+deathDate: 1767-02-24
+deathPlace: "Nový Bydžov"
 father: "JIří Rob (?–?)"
 mother: "Helena (?–?)"
 isGenerated: true

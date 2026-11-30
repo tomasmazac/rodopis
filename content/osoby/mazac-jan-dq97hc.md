@@ -3,8 +3,11 @@ id: dq97hc
 title: Jan Mazač
 firstName: Jan
 surname: Mazač
-birthDate: 1891
-deathDate: 1932
+birthDate: 1891-10-13
+birthPlace: "Horní Kamenice 228, Česká Kamenice"
+deathDate: 1932-06-22
+deathPlace: "Liberec"
+occupation: "úředník finančního ředitelství, vrchní respicient finanční stráže"
 father: bn9bff
 mother: q0r7kx
 yDna: I-FT413013

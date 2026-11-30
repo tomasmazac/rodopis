@@ -3,8 +3,9 @@ id: hsqha0
 title: Mária Kiššová (roz. Bratová)
 firstName: Mária
 surname: Bratová
-birthDate: 1877
-deathDate: 1963
+birthDate: 1877-04-13
+birthPlace: "Pohranice čp. 29"
+deathDate: 1963-01-06
 father: "Ján Brat (?–?)"
 mother: "Františka Rapavá (?–?)"
 ---

@@ -4,7 +4,8 @@ title: "Irena Rumanovská"
 firstName: "Irena"
 surname: "Rumanovská"
 birthDate: 1903
-deathDate: 1974
+birthPlace: "Slovakia"
+deathDate: 1974-05-22
 father: sa2z4n
 mother: q26p2n
 children:

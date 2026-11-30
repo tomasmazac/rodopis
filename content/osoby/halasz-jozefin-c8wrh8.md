@@ -5,6 +5,7 @@ firstName: "Jozefin"
 surname: "Halász"
 birthDate: 1895
 deathDate: 1971
+deathPlace: "Komarom"
 father: xr0c39
 mother: "Maria Schwarcz (?–1956)"
 isGenerated: true

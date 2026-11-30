@@ -3,8 +3,10 @@ id: hnx337
 title: "Emílie Řezáčová"
 firstName: "Emílie"
 surname: "Řezáčová"
-birthDate: 1913
-deathDate: 1990
+birthDate: 1913-03-05
+birthPlace: "Kosmonosy čp. 280"
+deathDate: 1990-01-23
+deathPlace: "Křivoklát"
 father: wzggq6
 mother: vj36j0
 isGenerated: true

@@ -5,6 +5,7 @@ firstName: "Ludmila"
 surname: "Pontová"
 birthDate: 1751
 deathDate: 1821
+deathPlace: "Kounice 69"
 father: "Antonius Pont"
 isGenerated: true
 ---

@@ -3,6 +3,7 @@ id: mghrng
 title: "Ladislav Recký"
 firstName: "Ladislav"
 surname: "Recký"
+deathPlace: "Slovensko"
 father: tbmsg5
 mother: "Berta Rišánek (?–?)"
 children:

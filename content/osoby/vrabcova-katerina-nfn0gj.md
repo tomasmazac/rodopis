@@ -3,7 +3,8 @@ id: nfn0gj
 title: 'Kateřina Marková (roz. Vrabcová)'
 firstName: 'Kateřina'
 surname: 'Vrabcová'
-birthDate: 1828
+birthDate: 1828-06-06
+birthPlace: "Olešnice čp. 7"
 father: "Václav Vrabec"
 mother: "Barbora Hrdinová"
 ---

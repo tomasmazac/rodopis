@@ -3,8 +3,10 @@ id: vteak8
 title: "Kateřina Bohuslavová"
 firstName: "Kateřina"
 surname: "Bohuslavová"
-birthDate: 1860
-deathDate: 1906
+birthDate: 1860-09-18
+birthPlace: "Dolní Stakory 4"
+deathDate: 1906-02-14
+deathPlace: "Kosmonosy 147"
 father: qpeteg
 mother: "Kateřina Mendlíková (?–?)"
 isGenerated: true

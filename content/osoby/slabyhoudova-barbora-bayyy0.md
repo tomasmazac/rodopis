@@ -4,7 +4,9 @@ title: "Barbora Slabyhoudová"
 firstName: "Barbora"
 surname: "Slabyhoudová"
 birthDate: 1826
-deathDate: 1896
+birthPlace: "Nechanice 30 Pyšely"
+deathDate: 1896-12-04
+deathPlace: "Michle 210"
 isGenerated: true
 ---
 

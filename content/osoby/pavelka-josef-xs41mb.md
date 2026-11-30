@@ -3,8 +3,11 @@ id: xs41mb
 title:  Josef Pavelka
 firstName: Josef
 surname: Pavelka
-birthDate: 1843
-deathDate: 1929
+birthDate: 1843-06-03
+birthPlace: "Nový Bydžov čp. 66"
+deathDate: 1929-02-04
+deathPlace: "Mělník čp. 156"
+occupation: "kontrolor při technické kontrole, písař, účetní"
 father: bkq5y1
 mother: gt1shj
 ---

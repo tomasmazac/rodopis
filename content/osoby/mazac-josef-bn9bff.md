@@ -3,8 +3,10 @@ id: bn9bff
 title: Josef Mazač
 firstName: Josef
 surname: Mazač
-birthDate: 1858
-deathDate: 1936
+birthDate: 1858-08-10
+birthPlace: "Praha 447/II"
+deathDate: 1936-06-09
+occupation: "zahradník, zahradník"
 photo: mazac-josef-portret.jpg
 mother: jrpv79
 yDna: I-FT413013

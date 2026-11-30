@@ -3,8 +3,10 @@ id: q0r7kx
 title: 'Marie Mazačová (roz. Škobisová)'
 firstName: 'Marie'
 surname: 'Škobisová'
-birthDate: 1860
-deathDate: 1898
+birthDate: 1860-11-08
+birthPlace: "Pyšely 56"
+deathDate: 1898-12-22
+deathPlace: "Česká Kamenice 424"
 father: yr1v0k
 mother: mqp7wq
 ---

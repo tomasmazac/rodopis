@@ -3,8 +3,10 @@ id: tepxbr
 title: "Anna Buriánková"
 firstName: "Anna"
 surname: "Buriánková"
-birthDate: 1744
-deathDate: 1822
+birthDate: 1744-10-14
+birthPlace: "Hoškovice"
+deathDate: 1822-05-22
+deathPlace: "Hoškovice 5"
 father: q4hks6
 mother: dt017r
 isGenerated: true

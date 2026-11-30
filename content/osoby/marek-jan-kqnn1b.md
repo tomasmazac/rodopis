@@ -3,8 +3,11 @@ id: kqnn1b
 title: Jan Marek
 firstName: Jan
 surname: Marek
-birthDate: 1860
-deathDate: 1934
+birthDate: 1860-01-31
+birthPlace: "Olešnice 29, okres Turnov"
+deathDate: 1934-09-23
+deathPlace: "Podhradí 46"
+occupation: "Hostinský"
 father: an1ke6
 mother: nfn0gj
 ---

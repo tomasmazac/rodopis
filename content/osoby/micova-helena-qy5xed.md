@@ -3,8 +3,11 @@ id: qy5xed
 title: Helena Morávková (roz. Míčová)
 firstName: Helena
 surname: Míčová
-birthDate: 1925
-deathDate: 2008
+birthDate: 1925-02-12
+birthPlace: "Brodce"
+deathDate: 2008-07-18
+deathPlace: "Mladá Boleslav, Česká republika"
+occupation: "učitelka"
 father: yfqn8w
 mother: xpkv9f
 mtDna: H1c3

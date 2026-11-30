@@ -3,8 +3,10 @@ id: yfqn8w
 title: Josef Míč
 firstName: Josef
 surname: Míč
-birthDate: 1894
-deathDate: 1979
+birthDate: 1894-08-09
+birthPlace: "Studenec 164"
+deathDate: 1979-05-10
+occupation: "adjunkt cukrovaru"
 father: q0wp7y
 mother: dd7q8d
 ---

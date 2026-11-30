@@ -4,7 +4,7 @@ title: "Josef Volštát"
 firstName: "Josef"
 surname: "Volštát"
 birthDate: 1927
-deathDate: 2011
+deathDate: 2011-12-19
 father: "Josef Volštát (?–?)"
 mother: wywskm
 children:

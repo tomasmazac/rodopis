@@ -3,8 +3,10 @@ id: mfdspm
 title: Stanislav Balla
 firstName: Stanislav
 surname: Balla
-birthDate: 1895
-deathDate: 1958
+birthDate: 1895-05-07
+birthPlace: "Malý Lapáš, Slovensko"
+deathDate: 1958-11-01
+deathPlace: "Veľký Lapáš, Slovensko"
 father: fq6873
 mother: c18dj2
 children:

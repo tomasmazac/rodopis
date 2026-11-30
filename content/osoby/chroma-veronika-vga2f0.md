@@ -3,8 +3,10 @@ id: vga2f0
 title: Veronika Ballová (roz. Chromá)
 firstName: Veronika
 surname: Chromá
-birthDate: 1903
-deathDate: 1981
+birthDate: 1903-06-04
+birthPlace: "Veľký Lapáš, Slovensko"
+deathDate: 1981-09-13
+deathPlace: "Nitra"
 father: dy0gka
 mother: m5cfsv
 children:

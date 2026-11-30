@@ -3,7 +3,9 @@ id: yr1v0k
 title: 'Leopold Škobis'
 firstName: 'Leopold'
 surname: 'Škobis'
-birthDate: 1838
+birthDate: 1838-03-02
+birthPlace: "Jílové 60"
+occupation: "obuvník"
 father: z0w875
 mother: z3g6mh
 ---

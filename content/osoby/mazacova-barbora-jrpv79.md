@@ -4,7 +4,8 @@ title: Barbora Mazačová
 firstName: Barbora
 surname: Mazačová
 birthDate: 1822
-deathDate: 1858
+birthPlace: "Kounice 37"
+deathDate: 1858-09-18
 father: qdjdep
 mother: jyd2g8
 ---

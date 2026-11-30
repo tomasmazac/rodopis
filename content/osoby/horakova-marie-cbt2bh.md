@@ -3,8 +3,8 @@ id: cbt2bh
 title: "Marie Horáková"
 firstName: "Marie"
 surname: "Horáková"
-birthDate: 1887
-deathDate: 1968
+birthDate: 1887-03-10
+deathDate: 1968-04-10
 isGenerated: true
 ---
 

@@ -4,7 +4,9 @@ title: "Veronika Urban"
 firstName: "Veronika"
 surname: "Urban"
 birthDate: 1798
-deathDate: 1870
+birthPlace: "Lapáš"
+deathDate: 1870-09-19
+deathPlace: "Lapáš"
 isGenerated: true
 ---
 

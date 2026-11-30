@@ -3,8 +3,10 @@ id: d06xhd
 title: František Récky
 firstName: František
 surname: Récky
-birthDate: 1935
-deathDate: 1990
+birthDate: 1935-12-21
+birthPlace: "Malý Lapáš, Slovensko"
+deathDate: 1990-12-07
+occupation: "Stavební dělník"
 father: vwzyys
 mother: q7n6jj
 children:

@@ -4,6 +4,7 @@ title: 'Kateřina Škobisová (roz. Šinorová)'
 firstName: 'Kateřina'
 surname: 'Šinorová'
 birthDate: 1837
+birthPlace: "Pyšely"
 father: ge54ky
 mother: "Kateřina Potůčková"
 ---

@@ -3,8 +3,9 @@ id: sazc1e
 title: Kateřina Jelínková (roz. Hradcová)
 firstName: Kateřina
 surname: Hradcová
-birthDate: 1856
-deathDate: 1895
+birthDate: 1856-05-13
+deathDate: 1895-11-05
+deathPlace: "Skalsko 73"
 father: "Josef Hradec (?–?)"
 mother: "Kateřina Nováková (?–?)"
 ---

@@ -3,8 +3,9 @@ id: cc22dy
 title: Jan Mazač
 firstName: Jan
 surname: Mazač
-birthDate: 1922
-deathDate: 1988
+birthDate: 1922-10-24
+birthPlace: "Rokytnice nad Jizerou"
+deathDate: 1988-03-23
 father: dq97hc
 mother: b4tnmv
 yDna: I-FT413013

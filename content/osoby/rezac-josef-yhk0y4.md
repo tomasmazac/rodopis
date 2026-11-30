@@ -3,7 +3,8 @@ id: yhk0y4
 title: 'Josef Řezáč'
 firstName: 'Josef'
 surname: 'Řezáč'
-birthDate: 1881
+birthDate: 1881-07-07
+birthPlace: "Kosmonosy 59"
 father: t29gsv
 mother: hd2jrj
 ---

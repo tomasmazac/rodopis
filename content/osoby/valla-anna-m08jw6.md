@@ -4,6 +4,7 @@ title: "Anna Valla"
 firstName: "Anna"
 surname: "Valla"
 birthDate: 1816
+birthPlace: "Slovakia"
 isGenerated: true
 ---
 

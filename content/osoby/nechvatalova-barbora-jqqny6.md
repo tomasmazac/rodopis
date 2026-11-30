@@ -4,7 +4,8 @@ title: "Barbora Nechvátalová"
 firstName: "Barbora"
 surname: "Nechvátalová"
 birthDate: 1766
-deathDate: 1830
+deathDate: 1830-07-19
+deathPlace: "Lštění 19"
 father: "Václav Nechvátal (?–?)"
 mother: "Kateřina N. (?–?)"
 children:

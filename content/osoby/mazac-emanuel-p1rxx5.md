@@ -6,6 +6,7 @@ surname: Mazač
 birthDate: 1895-12-18
 birthPlace: "[Česká Kamenice](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_Kamenice)"
 deathDate: 1949-03-13
+deathPlace: "Valdštejnské náměstí 163, Praha"
 occupation: diplomat
 photo: Photo1500339.jpg
 father: bn9bff

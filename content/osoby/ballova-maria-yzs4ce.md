@@ -3,8 +3,10 @@ id: yzs4ce
 title: "Mária Ballová"
 firstName: "Mária"
 surname: "Ballová"
-birthDate: 1923
-deathDate: 1949
+birthDate: 1923-08-07
+birthPlace: "Malý Lapáš"
+deathDate: 1949-01-14
+deathPlace: "Golianovo"
 father: mfdspm
 mother: vga2f0
 children:

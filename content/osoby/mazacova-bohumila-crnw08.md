@@ -3,7 +3,8 @@ id: crnw08
 title: 'Bohumila Jägerová (roz. Mazačová)'
 firstName: 'Bohumila'
 surname: 'Mazačová'
-birthDate: 1904
+birthDate: 1904-09-02
+birthPlace: "Dolní Prysk čp. 42"
 father: bn9bff
 mother: q53qkp
 ---

@@ -4,7 +4,8 @@ title: 'Martin Škobis'
 firstName: 'Martin'
 surname: 'Škobis'
 birthDate: 1771
-deathDate: 1806
+deathDate: 1806-07-08
+deathPlace: "Jílové 13"
 father: kd8t5p
 mother: "Anna N."
 ---

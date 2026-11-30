@@ -3,8 +3,9 @@ id: b4tnmv
 title: Marie Mazačová (roz. Marková)
 firstName: Marie
 surname: Marková
-birthDate: 1887
-deathDate: 1975
+birthDate: 1887-01-25
+birthPlace: "Podhradí čp. 6"
+deathDate: 1975-04-20
 father: kqnn1b
 mother: qvxqaj
 ---

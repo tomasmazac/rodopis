@@ -3,8 +3,11 @@ id: dd7q8d
 title: 'Anna Míčová (roz. Laurichová)'
 firstName: 'Anna'
 surname: 'Laurichová'
-birthDate: 1870
+birthDate: 1870-10-16
+birthPlace: "Studenec 277"
 deathDate: 1950
+deathPlace: "Jilemnice"
+occupation: "podomní obchodnice"
 father: hssgb8
 mother: c13ker
 ---

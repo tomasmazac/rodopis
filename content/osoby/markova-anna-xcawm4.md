@@ -3,7 +3,8 @@ id: xcawm4
 title: Anna Marková
 firstName: Anna
 surname: Marková
-birthDate: 1893
+birthDate: 1893-11-29
+birthPlace: "Podhradí čp. 6"
 father: kqnn1b
 mother: qvxqaj
 ---

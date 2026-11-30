@@ -3,8 +3,11 @@ id: qvxqaj
 title: Marie Marková (roz. Švermová)
 firstName: Marie
 surname: Švermová
-birthDate: 1867
-deathDate: 1937
+birthDate: 1867-05-04
+birthPlace: "Hrubý Ptýrov 13"
+deathDate: 1937-08-08
+deathPlace: "Mladá Boleslav, okresní nemocnice"
+occupation: "hospodská v Podhradí"
 father: kfn14j
 mother: b01pz3
 ---

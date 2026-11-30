@@ -3,7 +3,8 @@ id: spja93
 title: Blažena Bačkorová (roz. Jelínková)
 firstName: Blažena
 surname: Jelínková
-birthDate: 1885
+birthDate: 1885-04-24
+birthPlace: "Skalsko 73"
 deathDate: 1939
 father: yz4yjr
 mother: sazc1e

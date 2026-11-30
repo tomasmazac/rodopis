@@ -3,8 +3,10 @@ id: k9z8f0
 title: Ján Kišš
 firstName: Ján
 surname: Kišš
-birthDate: 1873
-deathDate: 1920
+birthDate: 1873-09-19
+birthPlace: "Veľký Lapáš"
+deathDate: 1920-03-31
+deathPlace: "Malý Lapáš"
 father: mkzm31
 mother: r80rzn
 ---

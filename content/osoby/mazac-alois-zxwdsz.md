@@ -3,8 +3,10 @@ id: zxwdsz
 title: Alois Mazač
 firstName: Alois
 surname: Mazač
-birthDate: 1906
-deathDate: 1983
+birthDate: 1906-06-20
+birthPlace: "Horní Kamenice 163, Česká Kamenice"
+deathDate: 1983-04-07
+deathPlace: "Liberec"
 father: bn9bff
 mother: q53qkp
 yDna: I-FT413013

@@ -3,8 +3,10 @@ id: earb97
 title: Augustin Konařík
 firstName: Augustin
 surname: Konařík
-birthDate: 1863
-deathDate: 1929
+birthDate: 1863-08-17
+birthPlace: "Halenkov"
+deathDate: 1929-07-05
+deathPlace: "Vsetín"
 father: nzxzt7
 mother: stnjq8
 ---

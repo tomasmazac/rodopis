@@ -3,7 +3,8 @@ id: an1ke6
 title: 'Jan Marek'
 firstName: 'Jan'
 surname: 'Marek'
-birthDate: 1825
+birthDate: 1825-03-22
+birthPlace: "Olešnice čp. 29"
 father: mpfbmj
 mother: gb6k1x
 ---

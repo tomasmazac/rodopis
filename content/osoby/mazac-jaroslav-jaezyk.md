@@ -3,8 +3,10 @@ id: jaezyk
 title: Jaroslav Mazač
 firstName: Jaroslav
 surname: Mazač
-birthDate: 1921
-deathDate: 2005
+birthDate: 1921-04-21
+birthPlace: "Rokytnice nad Jizerou"
+deathDate: 2005-02-14
+deathPlace: "Mladá Boleslav"
 father: dq97hc
 mother: b4tnmv
 children:

@@ -3,7 +3,8 @@ id: we23jb
 title: Josef Šístek
 firstName: Josef
 surname: Šístek
-birthDate: 1904
+birthDate: 1904-08-02
+birthPlace: "Říčany čp. 9"
 father: nyr37g
 mother: ag201r
 mtDna: H1c3

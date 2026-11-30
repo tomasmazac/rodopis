@@ -3,8 +3,10 @@ id: mhv6mz
 title: Josef Řezáč
 firstName: Josef
 surname: Řezáč
-birthDate: 1936
-deathDate: 2013
+birthDate: 1936-01-04
+birthPlace: "Mladá Boleslav"
+deathDate: 2013-12-26
+occupation: "strojní tiskař"
 mother: rwa7hf
 children:
   - "Soňa Foitová"

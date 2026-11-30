@@ -4,7 +4,9 @@ title: "Anna Filová"
 firstName: "Anna"
 surname: "Filová"
 birthDate: 1769
-deathDate: 1819
+birthPlace: "Násedlnice č. 1"
+deathDate: 1819-08-23
+deathPlace: "Násedlnice č. 14"
 isGenerated: true
 ---
 

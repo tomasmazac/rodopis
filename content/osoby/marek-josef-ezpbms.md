@@ -3,7 +3,8 @@ id: ezpbms
 title: Josef Marek
 firstName: Josef
 surname: Marek
-birthDate: 1891
+birthDate: 1891-12-30
+birthPlace: "Podhrádí čp. 6"
 father: kqnn1b
 mother: qvxqaj
 ---

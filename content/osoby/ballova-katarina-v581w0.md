@@ -3,7 +3,7 @@ id: v581w0
 title: "Katarína Ballová"
 firstName: "Katarína"
 surname: "Ballová"
-birthDate: 1928
+birthDate: 1928-11-07
 deathDate: 2017
 father: mfdspm
 mother: vga2f0

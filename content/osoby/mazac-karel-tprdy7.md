@@ -3,8 +3,10 @@ id: tprdy7
 title: Karel Mazač
 firstName: Karel
 surname: Mazač
-birthDate: 1884
-deathDate: 1952
+birthDate: 1884-12-29
+birthPlace: "Vršovice 166"
+deathDate: 1952-08-18
+deathPlace: "Mladá Boleslav"
 photo: mazac-karel-portret.jpg
 father: bn9bff
 mother: q0r7kx
