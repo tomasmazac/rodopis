@@ -4,9 +4,9 @@ title: Ludvík Konařík
 firstName: Ludvík
 surname: Konařík
 birthDate: 1883-07-10
-birthPlace: "Halenkov"
+birthPlace: "[Halenkov](https://cs.wikipedia.org/wiki/Halenkov)"
 deathDate: 1949-04-19
-deathPlace: "Český Brod"
+deathPlace: "[Český Brod](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%BD_Brod)"
 photo: konarik-ludvik-portret.jpg
 father: nzxzt7
 mother: stnjq8
