@@ -5,6 +5,7 @@ firstName: Karel
 surname: Mazač
 birth: 1884
 death: 1952
+photo: mazac-karel-portret.jpg
 father: bn9bff
 mother: q0r7kx
 children:

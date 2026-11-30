@@ -5,6 +5,7 @@ firstName: Josef
 surname: Mazač
 birth: 1858
 death: 1936
+photo: mazac-josef-portret.jpg
 mother: jrpv79
 yDna: I-FT413013
 ---
