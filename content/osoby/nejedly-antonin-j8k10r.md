@@ -6,7 +6,7 @@ surname: "Nejedlý"
 birthDate: 1891-10-23
 deathDate: 1972-02-12
 deathPlace: "Vrchlabí"
-occupation: "Četník"
+occupation: "četník"
 children:
   - "Nejedlá"
   - "Nejedlá"

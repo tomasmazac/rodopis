@@ -4,7 +4,7 @@ title: Josef Řezáč
 firstName: Josef
 surname: Řezáč
 birthDate: 1936-01-04
-birthPlace: "Mladá Boleslav"
+birthPlace: "[Mladá Boleslav](https://cs.wikipedia.org/wiki/Mlad%C3%A1_Boleslav)"
 deathDate: 2013-12-26
 occupation: "strojní tiskař"
 mother: rwa7hf

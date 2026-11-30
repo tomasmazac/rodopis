@@ -4,9 +4,9 @@ title: Josef Mazač
 firstName: Josef
 surname: Mazač
 birthDate: 1858-08-10
-birthPlace: "Praha 447/II"
+birthPlace: "Praha"
 deathDate: 1936-06-09
-occupation: "zahradník, zahradník"
+occupation: "zahradník, vrátný"
 photo: mazac-josef-portret.jpg
 mother: jrpv79
 yDna: I-FT413013
@@ -16,7 +16,7 @@ yDna: I-FT413013
 > [!WARNING] NEKOMPLETNÍ INFORMACE
 > Chybí matriční záznam o úmrtí nebo úmrtní list.
 
-**Josef Mazač** byl nemanželský syn [Barbory Mazačové](mazacova-barbora-jrpv79.md). Narodil se v úterý 10. srpna 1858 v [Praze](https://cs.wikipedia.org/wiki/Praha) v [porodnici u Apolináře](https://cs.wikipedia.org/wiki/Zemsk%C3%A1_porodnice_u_Apolin%C3%A1%C5%99e) přibližně v 9.45. [^1][^9]
+**Josef Mazač** byl nemanželský syn [Barbory Mazačové](mazacova-barbora-jrpv79.md). Narodil se v úterý 10. srpna 1858 v [Praze](https://cs.wikipedia.org/wiki/Praha) v [porodnici u Apolináře](https://cs.wikipedia.org/wiki/Zemsk%C3%A1_porodnice_u_Apolin%C3%A1%C5%99e) (čp. 447/II) přibližně v 9.45. [^1][^9]
 
 Do nalezince byl dán za osm dní ve středu 18. srpna 1858 a
 

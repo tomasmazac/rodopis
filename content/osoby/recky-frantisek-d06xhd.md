@@ -4,9 +4,10 @@ title: František Récky
 firstName: František
 surname: Récky
 birthDate: 1935-12-21
-birthPlace: "Malý Lapáš, Slovensko"
+birthPlace: "[Malý Lapáš](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1)"
 deathDate: 1990-12-07
-occupation: "Stavební dělník"
+occupation: "stavební dělník"
+photo: recky-frantisek-portret.jpg
 father: vwzyys
 mother: q7n6jj
 children:

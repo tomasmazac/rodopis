@@ -4,7 +4,7 @@ title: Júlia Récka (roz. Ballová)
 firstName: Júlia
 surname: Ballová
 birthDate: 1937-01-30
-birthPlace: "Malý Lapáš, Slovensko"
+birthPlace: "[Malý Lapáš](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1)"
 deathDate: 2006-12-10
 deathPlace: "[Veľký Lapáš](https://cs.wikipedia.org/wiki/Ve%C4%BEk%C3%BD_Lap%C3%A1%C5%A1)"
 father: mfdspm

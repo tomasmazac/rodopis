@@ -7,7 +7,7 @@ birthDate: 1760-11-14
 birthPlace: "Nová Ves 15"
 deathDate: 1846-03-26
 deathPlace: "Nová Ves u Bakova č. 15"
-occupation: "Chalupník"
+occupation: "chalupník"
 father: srgg8d
 mother: zxq9wz
 isGenerated: true

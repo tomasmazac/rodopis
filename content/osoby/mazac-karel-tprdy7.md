@@ -6,7 +6,7 @@ surname: Mazač
 birthDate: 1884-12-29
 birthPlace: "Vršovice 166"
 deathDate: 1952-08-18
-deathPlace: "Mladá Boleslav"
+deathPlace: "[Mladá Boleslav](https://cs.wikipedia.org/wiki/Mlad%C3%A1_Boleslav)"
 photo: mazac-karel-portret.jpg
 father: bn9bff
 mother: q0r7kx

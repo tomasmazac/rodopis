@@ -6,7 +6,7 @@ surname: Kišš
 birthDate: 1873-09-19
 birthPlace: "Veľký Lapáš"
 deathDate: 1920-03-31
-deathPlace: "Malý Lapáš"
+deathPlace: "[Malý Lapáš](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1)"
 father: mkzm31
 mother: r80rzn
 ---

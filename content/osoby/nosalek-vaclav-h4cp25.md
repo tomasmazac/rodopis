@@ -7,7 +7,7 @@ birthDate: 1765
 birthPlace: "Kosmonosy čp. 88"
 deathDate: 1814-08-21
 deathPlace: "Kosmonosy čp. 115"
-occupation: "domkář, domkař"
+occupation: "domkař"
 father: "Jakub Nosálek (?–1795)"
 isGenerated: true
 ---

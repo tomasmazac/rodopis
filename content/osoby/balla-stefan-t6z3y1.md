@@ -6,7 +6,7 @@ surname: "Balla"
 birthDate: 1932-12-14
 birthPlace: "Veľký Lapáš"
 deathDate: 2015
-occupation: "Krajčír"
+occupation: "krejčí"
 father: mfdspm
 mother: vga2f0
 children:

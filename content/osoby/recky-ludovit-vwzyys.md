@@ -4,7 +4,7 @@ title: Ľudovít Récky
 firstName: Ľudovít
 surname: Récky
 birthDate: 1887-07-26
-birthPlace: "Malý Lapáš"
+birthPlace: "[Malý Lapáš](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1)"
 deathDate: 1967-03-05
 father: vrpd0d
 mother: wff5vy

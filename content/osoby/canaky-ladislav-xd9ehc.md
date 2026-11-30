@@ -5,7 +5,7 @@ firstName: "Ladislav"
 surname: "Čanaky"
 birthDate: 1909
 deathDate: 1983
-occupation: "Stolař"
+occupation: "stolař"
 father: tnvhpf
 mother: pyme3k
 isGenerated: true

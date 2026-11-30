@@ -4,7 +4,7 @@ title: "Juraj Réczky"
 firstName: "Juraj"
 surname: "Réczky"
 birthDate: 1847-04-12
-birthPlace: "Malý Lapáš, Slovensko"
+birthPlace: "[Malý Lapáš](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1)"
 deathDate: 1920-11-28
 father: h6btbk
 mother: eafyqs

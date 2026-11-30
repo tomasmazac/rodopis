@@ -4,7 +4,7 @@ title: "Rozália Ballová"
 firstName: "Rozália"
 surname: "Ballová"
 birthDate: 1925-12-31
-birthPlace: "Malý Lapáš"
+birthPlace: "[Malý Lapáš](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1)"
 deathDate: 1999-06-23
 deathPlace: "Smolenice"
 father: crhc46

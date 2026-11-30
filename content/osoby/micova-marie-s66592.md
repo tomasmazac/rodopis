@@ -6,7 +6,7 @@ surname: "Míčová"
 birthDate: 1939-06-18
 deathDate: 2016-03-05
 deathPlace: "Praha"
-occupation: "Úřednice"
+occupation: "úřednice"
 father: z7mtrz
 mother: ncwb3j
 isGenerated: true

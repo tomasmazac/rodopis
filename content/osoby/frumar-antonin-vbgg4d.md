@@ -6,7 +6,7 @@ surname: "Frumar"
 birthDate: 1795
 birthPlace: "Brodce"
 deathDate: 1868
-occupation: "Mistr krejčovský"
+occupation: "krejčí"
 father: tx1eyg
 mother: bk60e4
 isGenerated: true

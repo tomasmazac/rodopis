@@ -4,9 +4,9 @@ title: "Olga Míčová"
 firstName: "Olga"
 surname: "Míčová"
 birthDate: 1929-03-25
-birthPlace: "Mladá Boleslav"
+birthPlace: "[Mladá Boleslav](https://cs.wikipedia.org/wiki/Mlad%C3%A1_Boleslav)"
 deathDate: 2025-04-19
-deathPlace: "Mladá Boleslav"
+deathPlace: "[Mladá Boleslav](https://cs.wikipedia.org/wiki/Mlad%C3%A1_Boleslav)"
 father: yfqn8w
 mother: xpkv9f
 children:

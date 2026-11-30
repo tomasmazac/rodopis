@@ -5,9 +5,10 @@ firstName: "Alois"
 surname: "Marschner"
 birthDate: 1828-05-28
 birthPlace: "Česká republika"
-deathPlace: "..."
-occupation: "reznik v Mistrovicich"
+occupation: "řezník"
 isGenerated: true
 ---
 
 # Alois Marschner
+
+reznik v Mistrovicich
