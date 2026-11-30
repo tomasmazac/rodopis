@@ -200,3 +200,20 @@ sup:has(> .footnote-ref) { vertical-align: baseline; font-size: inherit; }
 .breadcrumbs { margin-bottom: 1rem; color: var(--muted); font-size: 0.9rem; }
 .suggestions .mark { display: inline-block; width: 1em; }
 .suggestions .ancestor::before { content: ""; display: inline-block; width: 0.45em; height: 0.45em; border-radius: 50%; background: var(--accent); vertical-align: 0.1em; }
+
+/* Person infobox */
+.infobox { float: right; clear: right; width: 16rem; margin: 0.3rem 0 1rem 1.5rem; border: 1px solid #dfe2e5; border-radius: 4px; background: #f8f9fa; font-size: 0.9rem; line-height: 1.4; }
+.infobox-title { margin: 0; padding: 0.5rem; text-align: center; font-weight: 600; border-bottom: 1px solid #dfe2e5; }
+.infobox img { display: block; width: 100%; height: auto; border-bottom: 1px solid #dfe2e5; }
+.infobox table { display: table; width: 100%; margin: 0; }
+.infobox tr, .infobox tr:nth-child(2n) { background: none; }
+.infobox th, .infobox td { padding: 0.3rem 0.6rem; border: 0; vertical-align: top; text-align: left; }
+.infobox tr:first-child > * { padding-top: 0.7rem; }
+.infobox tr:last-child > * { padding-bottom: 0.7rem; }
+.infobox th { width: 40%; font-weight: 400; color: var(--muted); }
+/* Headings beside the box end at its edge instead of running their underline behind it. */
+.content h2 { overflow: hidden; }
+@media (max-width: 559px) {
+  .infobox { float: none; width: auto; margin: 0 0 1rem; }
+  .infobox img { width: auto; max-width: 60%; margin: 0 auto; border-bottom: 0; }
+}

@@ -5,6 +5,11 @@ firstName: Emanuel
 surname: Mazač
 birth: 1895
 death: 1949
+birthDate: 1895-12-18
+birthPlace: "[Česká Kamenice](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_Kamenice)"
+deathDate: 1949-03-13
+occupation: diplomat
+photo: Photo1500339.jpg
 father: bn9bff
 mother: q0r7kx
 yDna: I-FT413013

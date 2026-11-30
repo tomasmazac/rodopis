@@ -53,6 +53,12 @@ father: bn9bff      # id otce, nebo text pro otce bez stránky: "Josef Frumar (?
 mother: q0r7kx      # totéž pro matku
 children:           # jen děti bez vlastní stránky; děti se stránkou se doplní samy
   - "Ludmila Volštátová (1906–?)"
+birthDate: 1895-12-18   # volitelné: RRRR-MM-DD nebo RRRR-MM, rok musí sedět s birth
+birthPlace: "[Česká Kamenice](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_Kamenice)"  # volitelné, smí být odkaz
+deathDate: 1949-03-13   # totéž pro úmrtí (s death)
+deathPlace: Praha
+occupation: diplomat
+photo: Photo1500339.jpg # fotka do infoboxu ze static/images
 mtDna: H1c3         # haploskupina mtDNA; osoba se objeví na stránce /mtdna/h1c3.html
 yDna: I-FT413013    # haploskupina Y-DNA; stránka /y-dna/i-ft413013.html
 isGenerated: true   # jen pro stránky vygenerované z GEDCOM
@@ -80,6 +86,7 @@ draft: true         # stránka se negeneruje; odkazy na ni jsou jen text
 - Nedělitelné mezery doplní build sám (`layouts/_partials/nbsp.html`): po jednopísmenných předložkách a spojkách, v datech, mezi číslem a slovem („21 let“), po zkratce před číslem („čp. 405“) a po titulu („MUDr. Marie“). Jinde (iniciály, „Praha 1“) se píše `&nbsp;` ručně.
 - Zdroje jsou poznámky pod čarou: v textu `[^1]`, na konci stránky nadpis `## Zdroje` a pod ním `[^1]: Popis zdroje`. Sousední odkazy (`[^2][^1]`) se na webu spojí do `[1, 2]`. Zdroj, který v textu není citovaný, Hugo nezobrazí; build na to upozorní.
 - Sekce „Rodiče“, „Sourozenci“, „Potomci“ a „DNA“ se do textu nepíšou. Vytvoří je šablona z `father`, `mother`, `children`, `mtDna` a `yDna` a vloží je za vyprávění, před sekce „Útržky“, „Jmenovec“, „Odkazy“, „Externí odkazy“ a „Zdroje“.
+- Infobox vpravo vedle úvodu (`layouts/_partials/infobox.html`) vznikne z frontmatteru: narození, úmrtí s věkem, povolání, rodiče, DNA a fotka. Řádek bez údaje se nezobrazí. Věk je přesný jen ze dvou úplných dat, jinak z roků (např. „53–54 let“).
 - Vztah se zapisuje jen u dítěte (`father`, `mother`). Potomky se stránkou šablona najde sama; do `children` patří jen děti bez stránky, jinak budou na stránce dvakrát. Build skončí chybou, když `father` / `mother` vypadá jako id, ale taková osoba není, nebo když je v `children` id.
 - Sourozenci jsou ostatní děti rodičů, kteří mají stránku: děti se stránkou i text z `children` rodiče. Kdo má oba rodiče jen jako text, sourozence nemá. „(po otci)“ / „(po matce)“ se ukáže jen u sourozence se stránkou, který má druhého rodiče zapsaného jinak.
 - V seznamech příbuzných se ukazuje rodné jméno (`firstName` + `surname`) a roky ze stránky příbuzného, ne titulek.
