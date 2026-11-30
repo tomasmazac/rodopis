@@ -28,7 +28,7 @@
   {{- if and $exact (lt (add (mul $d.month 100) $d.day) (add (mul $b.month 100) $b.day)) }}{{ $n = sub $n 1 }}{{ end -}}
   {{- $unit := cond (eq $n 1) "rok" (cond (and (ge $n 2) (le $n 4)) "roky" "let") -}}
   {{- if eq $n 0 -}}
-    {{- $age = "méně než rok" -}}
+    {{- $age = "do 1 roku" -}}
   {{- else if and $exact (gt $n 0) -}}
     {{- $age = printf "%d %s" $n $unit -}}
   {{- else if gt $n 0 -}}
@@ -41,8 +41,9 @@
   {{- $when := index $text (index $keys 0) | default "" -}}
   {{- $where := "" -}}
   {{- with index $p (index $keys 1) }}{{ $where = $page.RenderString . | string }}{{ end -}}
+  {{- /* As on Wikipedia: the age goes right under the date, the place below. */ -}}
+  {{- if and (eq (index $keys 0) "death") $age $when }}{{ $when = printf "%s<br>(ve věku %s)" $when $age }}{{ end -}}
   {{- $cell := cond (and $when $where) (printf "%s<br>%s" $when $where) (printf "%s%s" $when $where) -}}
-  {{- if and (eq (index $keys 0) "death") $age $cell }}{{ $cell = printf "%s<br>(%s)" $cell $age }}{{ end -}}
   {{- with $cell }}{{ $rows = $rows | append (dict "label" (substr $label 1) "html" .) }}{{ end -}}
 {{- end -}}
 {{- with $p.occupation }}{{ $rows = $rows | append (dict "label" "Povolání" "html" ($page.RenderString . | string)) }}{{ end -}}
