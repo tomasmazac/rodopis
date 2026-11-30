@@ -6,7 +6,7 @@ surname: Balla
 birthDate: 1895-05-07
 birthPlace: "Malý Lapáš, Slovensko"
 deathDate: 1958-11-01
-deathPlace: "Veľký Lapáš, Slovensko"
+deathPlace: "[Veľký Lapáš](https://cs.wikipedia.org/wiki/Ve%C4%BEk%C3%BD_Lap%C3%A1%C5%A1)"
 father: fq6873
 mother: c18dj2
 children:

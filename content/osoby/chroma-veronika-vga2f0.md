@@ -4,7 +4,7 @@ title: Veronika Ballová (roz. Chromá)
 firstName: Veronika
 surname: Chromá
 birthDate: 1903-06-04
-birthPlace: "Veľký Lapáš, Slovensko"
+birthPlace: "[Veľký Lapáš](https://cs.wikipedia.org/wiki/Ve%C4%BEk%C3%BD_Lap%C3%A1%C5%A1)"
 deathDate: 1981-09-13
 deathPlace: "Nitra"
 father: dy0gka
