@@ -81,7 +81,8 @@ a:hover { text-decoration: underline; }
 .suggestions a { display: block; padding: 0.4rem 0.6rem; border-radius: 4px; color: #557595; line-height: 1.4; }
 .suggestions a:hover { text-decoration: none; }
 .suggestions li.focused a { background: #f3f4f5; color: var(--accent); }
-.suggestions .lifespan { margin-left: 0.4em; color: var(--muted); font-weight: 400; font-size: 0.9em; }
+/* --muted falls below 4.5:1 on the highlighted row. */
+.suggestions .lifespan { margin-left: 0.4em; color: #6b6b6b; font-weight: 400; font-size: 0.9em; }
 
 /* Layout */
 main { padding-top: 3.6rem; }
@@ -210,7 +211,8 @@ sup:has(> .footnote-ref) { vertical-align: baseline; font-size: inherit; }
 .infobox th, .infobox td { padding: 0.3rem 0.6rem; border: 0; vertical-align: top; text-align: left; }
 .infobox tr:first-child > * { padding-top: 0.7rem; }
 .infobox tr:last-child > * { padding-bottom: 0.7rem; }
-.infobox th { width: 40%; font-weight: 400; color: var(--muted); }
+/* --muted falls below 4.5:1 on the box's gray background. */
+.infobox th { width: 40%; font-weight: 400; color: #6b6b6b; }
 /* Headings beside the box end at its edge instead of running their underline behind it. */
 .content h2 { overflow: hidden; }
 @media (max-width: 559px) {
