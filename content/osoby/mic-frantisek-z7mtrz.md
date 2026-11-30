@@ -15,4 +15,4 @@ isGenerated: true
 
 # František Míč
 
-**František Míč** se narodil v 10. listopadu 1898 ve [Studenci](https://cs.wikipedia.org/wiki/Studenec_(okres_Semily)) čp. 128. 
+**František Míč** se narodil 10. listopadu 1898 ve [Studenci](https://cs.wikipedia.org/wiki/Studenec_(okres_Semily)) čp. 128. 

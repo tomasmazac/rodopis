@@ -19,4 +19,4 @@ isGenerated: true
 
 **Václav Hašlar** se narodil 13. ledna 1902 ve [Zvířeticích](https://cs.wikipedia.org/wiki/Zv%C3%AD%C5%99etice).
 
-Kolář, karosář ve Škodovce (Mladá Bolerslav)
+Kolář, karosář ve Škodovce (Mladá Boleslav)
