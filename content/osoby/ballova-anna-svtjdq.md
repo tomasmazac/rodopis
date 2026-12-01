@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Anna Ballová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Valovičová (rozená Ballová) má místo narození 'Malý Lapáš čp. 3', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Malý Lapáš čp. 4' se objevuje 4krát.

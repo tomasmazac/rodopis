@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Karel Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Karel Škobis má místo narození 'Jílové 2', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Jílové 6' se objevuje 3krát.
+> * Karel Škobis má místo úmrtí 'Jílové 2', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Jílové 6' se objevuje 3krát.

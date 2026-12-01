@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Josef Kocourek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Datum svatby Josef Kocourek (19. února 1789) se objevilo před jeho datem narození (1851).

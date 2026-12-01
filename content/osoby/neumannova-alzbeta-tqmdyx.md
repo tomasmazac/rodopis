@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Alžběta Neumannová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Alžběta Hradecká (rozená Neumannová) má místo narození 'Skalsko 63', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Skalsko 73' se objevuje 5krát.

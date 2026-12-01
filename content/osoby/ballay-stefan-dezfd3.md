@@ -9,3 +9,6 @@ isGenerated: true
 ---
 
 # Štefan Ballay
+
+> [!WARNING] MOŽNÁ CHYBA
+> Štefan Ballay má příjmení 'Ballay', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Balla' se objevuje 27krát.

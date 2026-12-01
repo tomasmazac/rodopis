@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Rozálie Škobisová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Rozálie Mikulášová (rozená Škobisová) má místo narození 'Jílové 35', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Jílové 45' se objevuje 5krát.

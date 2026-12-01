@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Jozefa Réczky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozefa Czinger (rozená Réczky) (narozena 14. listopadu 1853) není označena jako zesnulá a má poněkud hodně roků (173 let).

@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # František Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> František Škobis má místo úmrtí 'Jílové 167', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

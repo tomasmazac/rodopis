@@ -11,3 +11,8 @@ isGenerated: true
 ---
 
 # Josef Průšek z Násedlnice
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Kateřina Průšková (narozena 8. prosince 1798) a její bratr Josef Průšek z Násedlnice (narozen 1. února 1799) jsou příliš blízko věkem (55 dní od sebe: zhruba jeden měsíc a 25 dní).
+> * Josef Průšek (narozen 1794) a jeho bratr Josef Průšek z Násedlnice (narozen 1. února 1799) mají stejné křestní jméno.

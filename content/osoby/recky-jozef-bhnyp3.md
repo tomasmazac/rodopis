@@ -15,3 +15,6 @@ isGenerated: true
 ---
 
 # Jozef Récky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozef Récky je označen na fotografii hrob rodiny Jozefa Réckeho s rodičmi datované 12. srpna 2018, což je po datu jeho úmrtí 1962.

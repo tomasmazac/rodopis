@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # František Holý
+
+> [!WARNING] MOŽNÁ CHYBA
+> František Holý má příjmení 'Holý', které se už dvakrát objevuje v rodokmenu, zatímco podobné hláskování 'Hollý' se objevuje 5krát.

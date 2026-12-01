@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # Ferdinand Bukowský
+
+> [!WARNING] MOŽNÁ CHYBA
+> Ferdinand Bukowský má příjmení 'Bukowský', které se už dvakrát objevuje v rodokmenu, zatímco podobné hláskování 'Bukowská' se objevuje 5krát.

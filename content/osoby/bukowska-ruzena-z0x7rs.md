@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # Růžena Bukowská
+
+> [!WARNING] MOŽNÁ CHYBA
+> Růžena Bukowská (narozena 4. listopadu 1880) a její sestra Františka Bukowská (narozena 5. srpna 1881) jsou příliš blízko věkem (274 dní od sebe: asi 9 měsíců a 4 dny).

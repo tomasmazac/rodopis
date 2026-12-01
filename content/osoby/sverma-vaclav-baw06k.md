@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Václav Šverma
+
+> [!WARNING] MOŽNÁ CHYBA
+> Václav Šverma má místo narození 'Hrubý Ptýrov č.13', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Hrubý Ptýrov č. 13' se objevuje 3krát.

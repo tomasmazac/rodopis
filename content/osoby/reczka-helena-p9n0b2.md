@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Helena Réczka
+
+> [!WARNING] MOŽNÁ CHYBA
+> Helena Réczka má příjmení 'Réczka', které se už dvakrát objevuje v rodokmenu, zatímco podobné hláskování 'Réczky' se objevuje 11krát.

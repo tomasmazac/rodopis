@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Anna Bartošová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Průšková (rozená Bartošová) má místo narození 'Horky u Bakova č. 1', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Horky u Bakova č. 13' se objevuje 3krát.

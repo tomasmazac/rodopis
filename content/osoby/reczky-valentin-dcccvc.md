@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Valentin Réczky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Valentin Réczky (narozen 13. dubna 1852) není označen jako zesnulý a má poněkud hodně roků (174 let).

@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Františka Reczka
+
+> [!WARNING] MOŽNÁ CHYBA
+> Františka Kováčová (rozená Reczka) má příjmení 'Reczka', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Reczky' se objevuje 10krát.

@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Karel Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Karel Škobis má místo narození 'Pyšely 59', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Pyšely 56' se objevuje 5krát.

@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Josef Průšek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Průšek má místo narození 'Boseň č. 34', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Boseň č. 39' se objevuje 18krát.

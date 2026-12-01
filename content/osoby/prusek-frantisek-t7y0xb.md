@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # František Průšek
+
+> [!WARNING] MOŽNÁ CHYBA
+> František Průšek má místo úmrtí 'Nová Ves u Bakova č. 11', které se objevuje 5krát v rodokmenu, zatímco podobné hláskování 'Nová Ves u Bakova č. 15' se objevuje 49krát.

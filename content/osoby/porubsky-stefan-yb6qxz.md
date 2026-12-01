@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Štefan Porubský
+
+> [!WARNING] MOŽNÁ CHYBA
+> Štefan Porubský má příjmení 'Porubský', které se už jednou objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Porubská' se objevuje 6krát.

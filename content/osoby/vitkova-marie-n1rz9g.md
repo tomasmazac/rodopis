@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Marie Vítková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Homolková (rozená Vítková) se narodila 1819, po smrti své matky Kateřina Vítková (rozená Zemanová) 26. srpna 1788.

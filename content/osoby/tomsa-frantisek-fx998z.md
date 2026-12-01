@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # František Tomsa
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Vavřinec Tomsa se narodil 23. července 1817, po smrti svého otce František Tomsa 16. února 1796.
+> * Datum svatby František Tomsa (21. února 1837) se objevuje po datu jeho smrti (16. února 1796).

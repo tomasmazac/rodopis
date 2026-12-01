@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Karel Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Karel Škobis (narozen 1770) není označen jako zesnulý a má poněkud hodně roků (256 let).

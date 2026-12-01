@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Veronika Zahumenická
+
+> [!WARNING] MOŽNÁ CHYBA
+> Veronika Vavrovičová (rozená Zahumenická) má příjmení 'Zahumenická', které se už jednou objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Zahumenický' se objevuje 4krát.

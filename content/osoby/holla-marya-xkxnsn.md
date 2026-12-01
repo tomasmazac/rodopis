@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Marya Hollá
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marya Haverius (rozená Hollá) má příjmení 'Hollá', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Hollý' se objevuje 5krát.

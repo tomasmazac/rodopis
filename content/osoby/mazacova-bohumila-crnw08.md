@@ -15,6 +15,9 @@ mother: q53qkp
 > - Chybí matriční záznam o narození nebo rodný list.
 > - Chybí matriční záznam o úmrtí nebo úmrtní list.
 
+> [!WARNING] MOŽNÁ CHYBA
+> Bohumila Jägerová (rozená Mazačová) je označena na fotografii I-N_I-O_I- Z_inv_c_2239_sig_L45_C_1872-1910_Dolni_Prysk_Horni_Prysk_Vesnicka_028 datované 1872, která je před datem jejího narození 2. září 1904.
+
 **Bohumila Barbora Jägerová** (roz. **Mazačová**) byla dcerou [Josefa Mazače](mazac-josef-bn9bff.md) a jeho druhé ženy Bohumily Tomanové. Narodila se 2. září 1904 v [Dolním Prysku](https://cs.wikipedia.org/wiki/Doln%C3%AD_Prysk) čp. 42. [^2]
 
 {{< photo src="Photo1500346.jpg" alt="Svatební fotografie Bohumily a Jindřicha Jägerových (18. července 1927, Česká Kamenice)" size="md" >}}

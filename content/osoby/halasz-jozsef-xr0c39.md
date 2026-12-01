@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Jozsef Halász
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozsef Halász je označen na fotografii CIMG1432 datované 15. ledna 2009, což je po datu jeho úmrtí 1934.

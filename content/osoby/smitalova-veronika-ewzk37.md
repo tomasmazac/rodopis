@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Veronika Šmitalová
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Ľudovít Vavrovič (narozen 3. července 1892) a jeho matka Veronika Vavrovičová (rozená Šmitalová) (narozena 19. března 1877) jsou od sebe 15 let.
+> * Veronika Vavrovičová (rozená Šmitalová) (narozena 19. března 1877) byla poněkud mladá na to, aby se vdala 25. ledna 1892, když jí bylo 14 let.

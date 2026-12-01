@@ -13,6 +13,9 @@ mtDna: H1c3
 ---
 # Marie Šístková (roz. Pavelková)
 
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Antonie Šístková (rozená Pavelková) je označena na fotografii CZEC0004D_Matriky-Church-books-Hradec- Kr†lovā-115-3531-1861-1873_00521 datované 1861, která je před datem jejího narození 20. března 1872.
+
 **Marie Antonie Šístková** (roz. **Pavelková**) byla dcerou [Josefa Pavelky](pavelka-josef-xs41mb.md) a Aloisie Tomsové. Narodila se 20. března 1872 v [Novém Bydžově](https://cs.wikipedia.org/wiki/Nov%C3%BD_Byd%C5%BEov), křest proběhl následující den. [^1]
 
 {{< photo src="Photo1500274.jpg" alt="Marie Pavelková (nedatováno)" size="md" >}}

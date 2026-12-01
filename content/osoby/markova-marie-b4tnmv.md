@@ -14,6 +14,9 @@ mother: qvxqaj
 > [!WARNING] NEKOMPLETNÍ INFORMACE
 > - Chybí matriční záznam o úmrtí nebo úmrtní list.
 
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Magdaléna Mazačová (rozená Marková) je označena na fotografii Bakov_nad_Jizerou_11__208 datované 7. února 2008, což je po datu jejího úmrtí 20. dubna 1975.
+
 **Marie Magdalena Mazačová** (roz. **Marková**) byla dcera [Jana Marka](marek-jan-kqnn1b.md) a [Marie Švermové](svermova-marie-qvxqaj.md). Narodila se 25. ledna 1887 v [Podhradí](https://cs.wikipedia.org/wiki/Podhrad%C3%AD_(Bakov_nad_Jizerou)) čp. 6. [^1]
 
 Dne 4. září 1920 se v [Jilemnici](https://cs.wikipedia.org/wiki/Jilemnice) provdala za [Jana Mazače](mazac-jan-dq97hc.md). [^2]

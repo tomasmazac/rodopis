@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Michal Porubský
+
+> [!WARNING] MOŽNÁ CHYBA
+> Michal Porubský má příjmení 'Porubský', které se už jednou objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Porubská' se objevuje 6krát.

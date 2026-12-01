@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Štefan Beláni
+
+> [!WARNING] MOŽNÁ CHYBA
+> Štefan Beláni je označen na fotografii Rodina Belániová, potomkovia Jozefíny Csanakyovej, rod. Reczkej, dcéry Juraja Reczkeho datované 27. července 2017, což je po datu jeho úmrtí 1944.

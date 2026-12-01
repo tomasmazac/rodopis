@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Josef Laurich
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Laurich (narozen 11. července 1844) a jeho otec Ignác Laurich (narozen 1835?) jsou od sebe 9 let.

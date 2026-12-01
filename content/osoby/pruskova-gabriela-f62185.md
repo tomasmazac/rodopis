@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Gabriela Průšková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Gabriela Najman (rozená Průšková) má místo úmrtí 'Boseň č. 31', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Boseň č. 39' se objevuje 18krát.

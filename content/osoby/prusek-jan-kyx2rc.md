@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Jan Průšek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jan Průšek (narozen 10. dubna 1804) a jeho bratr Jan Průšek (narozen 22. srpna 1806) mají stejné křestní jméno.

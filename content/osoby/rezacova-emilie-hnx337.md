@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Emílie Řezáčová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Emílie Tumpachová (rozená Řezáčová) má místo narození 'Kosmonosy čp. 280', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 28' se objevuje dvakrát.

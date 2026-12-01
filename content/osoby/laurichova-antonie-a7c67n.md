@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Antonie Laurichová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Antonie Laurichová (narozena 13. června 1839) a její otec Ignác Laurich (narozen 1835?) jsou od sebe 4 roky.

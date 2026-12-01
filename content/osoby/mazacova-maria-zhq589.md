@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Maria Mazačová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Maria Anna Mazačová má místo narození 'Kounice 42', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kounice 46' se objevuje 16krát.

@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Anna Škobisová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Povolná (ovd.), Brábníková (rozená Škobisová) má místo narození 'Pyšely 58', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Pyšely 56' se objevuje 5krát.

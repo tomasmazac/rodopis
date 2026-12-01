@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Samuel Mansfeld
+
+> [!WARNING] MOŽNÁ CHYBA
+> Samuel Mansfeld (narozen 1737) a jeho bratr Samuel Mansfeld (narozen 1742) mají stejné křestní jméno.

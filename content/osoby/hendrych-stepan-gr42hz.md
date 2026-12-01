@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Štěpán Hendrych
+
+> [!WARNING] MOŽNÁ CHYBA
+> Štěpán Hendrych (narozen 24. května 1884) není označen jako zesnulý a má poněkud hodně roků (142 let).

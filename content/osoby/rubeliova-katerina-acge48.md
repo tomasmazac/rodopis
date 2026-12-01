@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Kateřina Rubeliová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Škobisová (rozená Rubeliová) má místo narození 'Jílové 196', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

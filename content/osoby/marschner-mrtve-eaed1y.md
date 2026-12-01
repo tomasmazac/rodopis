@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # mrtve Marschner
+
+> [!WARNING] MOŽNÁ CHYBA
+> mrtve narozeny Marschner má místo narození 'Steinschonau 452', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Steinschonau 457' se objevuje 4krát.

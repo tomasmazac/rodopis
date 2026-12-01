@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Edmund Hendrych
+
+> [!WARNING] MOŽNÁ CHYBA
+> Edmund Hendrych (narozen 8. července 1875) není označen jako zesnulý a má poněkud hodně roků (151 let).

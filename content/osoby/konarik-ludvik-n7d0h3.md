@@ -13,6 +13,12 @@ mother: stnjq8
 ---
 # Ludvík Konařík
 
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Ludvík Josef Konařík je označen na fotografii IMG_0574 datované 20. června 2018, což je po datu jeho úmrtí 19. dubna 1949.
+> * Ludvík Josef Konařík je označen na fotografii IMG_0572 datované 20. června 2018, což je po datu jeho úmrtí 19. dubna 1949.
+> * Ludvík Josef Konařík je označen na fotografii IMG_0576 datované 20. června 2018, což je po datu jeho úmrtí 19. dubna 1949.
+
 **Ludvík Josef Konařík** (řádovým jménem **Efrém**) byl nejmladším synem [Josefa Konaříka](konarik-josef-nzxzt7.md) a [Terezie Foltýnové](foltynova-terezie-stnjq8.md). Narodil se 10. července 1883 v [Halenkově](https://cs.wikipedia.org/wiki/Halenkov) čp. 13. [^1] [^6]
 
 Když bylo Ludvíkovi devět let (1892 nebo 1893), jeho rodiče se přestěhovali do Valašského Meziříčí. Zde studoval na Vyšším státním gymnáziu (dnes [Gymnázium Františka Palackého Valašské Meziříčí](https://cs.wikipedia.org/wiki/Gymn%C3%A1zium_Franti%C5%A1ka_Palack%C3%A9ho_Vala%C5%A1sk%C3%A9_Mezi%C5%99%C3%AD%C4%8D%C3%AD)), ale v sextě studium přerušil a nastoupil na praxi v lékárně v [Lošticích](https://cs.wikipedia.org/wiki/Lo%C5%A1tice). [^7]

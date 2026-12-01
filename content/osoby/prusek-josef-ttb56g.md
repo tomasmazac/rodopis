@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Josef Průšek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Jiří Průšek má místo narození 'Veselá č. 41', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Veselá č. 42' se objevuje 6krát.

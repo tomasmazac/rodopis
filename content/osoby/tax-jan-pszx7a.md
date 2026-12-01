@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Jan Nepomuk Tax
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jan Nepomuk Tax (narozen 16. května 1880) není označen jako zesnulý a má poněkud hodně roků (146 let).

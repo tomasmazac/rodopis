@@ -9,3 +9,6 @@ isGenerated: true
 ---
 
 # Anna Valla
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Palaticzki (rozená Valla) má příjmení 'Valla', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Balla' se objevuje 27krát.

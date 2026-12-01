@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Anna Čiháková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Čiháková má místo úmrtí 'Jílové 31', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 32' se objevuje dvakrát.

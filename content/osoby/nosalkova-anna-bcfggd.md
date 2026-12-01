@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Anna Nosálková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Schmidt (rozená Nosálková) má Alternativní narození místo 'Kosmonosy 88', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Kosmonosy 89' se objevuje 3krát.

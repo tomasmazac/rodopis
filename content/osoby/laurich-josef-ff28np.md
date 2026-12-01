@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Josef Laurich
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Josef Laurich má místo narození 'Studenec 102', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Studenec 12' se objevuje 4krát.
+> * Josef Laurich má místo úmrtí 'Studenec 102', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Studenec 12' se objevuje 4krát.

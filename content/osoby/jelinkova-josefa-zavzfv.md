@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Josefa Jelínková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josefa Řídká (rozená Jelínková) má místo narození 'Skalsko 29', které se objevuje 5krát v rodokmenu, zatímco podobné hláskování 'Skalsko 20' se objevuje 13krát.

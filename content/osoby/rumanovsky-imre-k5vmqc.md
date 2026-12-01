@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Imre Rumanovsky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Imre Rumanovsky má příjmení 'Rumanovsky', které se už dvakrát objevuje v rodokmenu, zatímco podobné hláskování 'Rumanovski' se objevuje 5krát.

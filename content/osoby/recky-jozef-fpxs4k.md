@@ -16,3 +16,6 @@ isGenerated: true
 ---
 
 # Jozef Récky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozef Récky je označen na fotografii hrob nebohého Jozefa Réckeho a jeho syn Daniel Récky, Nitra, 10. 6. 1983 datované 1983, což je po datu jeho úmrtí 22. září 1977.

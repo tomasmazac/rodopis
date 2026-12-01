@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Terezie Čiháková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Terezie Čiháková má místo narození 'Jílové 148', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 149' se objevuje 5krát.

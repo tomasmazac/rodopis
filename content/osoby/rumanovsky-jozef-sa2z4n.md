@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # Jozef Rumanovsky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozef Rumanovsky má příjmení 'Rumanovsky', které se už dvakrát objevuje v rodokmenu, zatímco podobné hláskování 'Rumanovski' se objevuje 5krát.

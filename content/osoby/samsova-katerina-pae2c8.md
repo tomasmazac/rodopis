@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Kateřina Samšová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Švermová (rozená Samšová) má příjmení 'Samšová', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Samešová' se objevuje 5krát.

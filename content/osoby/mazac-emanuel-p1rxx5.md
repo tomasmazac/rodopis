@@ -15,6 +15,9 @@ yDna: I-FT413013
 ---
 # Emanuel Mazač
 
+> [!WARNING] MOŽNÁ CHYBA
+> Emanuel Josef Mazač je označen na fotografii N_I- N_inv_c_1024_sig_L17_62_1888-1896_Horni_Kamenice_133 datované 1888, která je před datem jeho narození 18. prosince 1895.
+
 **Emanuel Josef Mazač** byl synem [Josefa Mazače](mazac-josef-bn9bff.md) a [Marie Škobisové](skobisova-marie-q0r7kx.md). [^1]
 
 ## Život

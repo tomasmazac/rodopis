@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # Ján Balla
+
+> [!WARNING] MOŽNÁ CHYBA
+> Ján Balla je označen na fotografii Cintorín Malý Lapáš (hrob č. 26) datované 25. října 2014, což je po datu jeho úmrtí 16. prosince 1985.

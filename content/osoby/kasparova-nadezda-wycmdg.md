@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Naděžda Kašparová
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Naděžda Trnka (rozená Kašparová) je označena na fotografii Nada Kasparova datované 15. ledna 2009, což je po datu jejího úmrtí 15. října 2000.
+> * Naděžda Trnka (rozená Kašparová) je označena na fotografii Kaspar family datované 15. ledna 2009, což je po datu jejího úmrtí 15. října 2000.

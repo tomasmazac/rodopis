@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Jan Řezáč
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jan (Nepomucký) Řezáč má místo narození 'Kosmonosy č.p. 89', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 89' se objevuje 3krát.

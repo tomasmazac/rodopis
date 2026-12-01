@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # František Čihák
+
+> [!WARNING] MOŽNÁ CHYBA
+> František Čihák má místo úmrtí 'Jílové 46', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

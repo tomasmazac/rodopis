@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Vojtěch Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Vojtěch Škobis má místo úmrtí 'Jílové 20', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 60' se objevuje 6krát.

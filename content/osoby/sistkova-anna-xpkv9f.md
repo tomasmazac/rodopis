@@ -12,6 +12,11 @@ mtDna: H1c3
 ---
 # Anna Míčová (roz. Šístková)
 
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Anna Aloisie Míčová (rozená Šístková) je označena na fotografii IMG_0574 datované 20. června 2018, což je po datu jejího úmrtí 6. srpna 1983.
+> * Anna Aloisie Míčová (rozená Šístková) je označena na fotografii IMG_0577 datované 20. června 2018, což je po datu jejího úmrtí 6. srpna 1983.
+
 **Anna Aloisie Míčová** (rozená **Šístková**) byla dcerou Františka Šístka a Marie Pavelkové. Narodila se 12. ledna 1901 v [Říčanech](https://cs.wikipedia.org/wiki/Studenec_(okres_Semily)) čp. 9. [^1] Byla manželkou [Josefa Míče](mic-josef-yfqn8w.md). \[2–3]
 
 Zemřela po delší nemoci v sobotu 6. srpna 1983 ve věku 82 let. [^4]

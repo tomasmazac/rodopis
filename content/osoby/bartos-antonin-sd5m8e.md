@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Antonín Bartoš
+
+> [!WARNING] MOŽNÁ CHYBA
+> Antonín Bartoš je označen na fotografii Bela_pod_Bezdezem_22__034 datované 12. března 2008, což je po datu jeho úmrtí 4. dubna 1893.

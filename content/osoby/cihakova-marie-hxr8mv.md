@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Marie Čiháková
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Marie Čiháková má místo narození 'Jílové 6', které se objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.
+> * Marie Čiháková má místo úmrtí 'Jílové 6', které se objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

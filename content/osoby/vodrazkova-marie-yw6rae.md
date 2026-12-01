@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Marie Vodrážková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Škobisová, Pražáková (rozená Vodrážková) má místo úmrtí 'Jílové 86', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

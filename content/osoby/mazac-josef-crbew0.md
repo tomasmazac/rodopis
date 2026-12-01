@@ -14,3 +14,8 @@ isGenerated: true
 ---
 
 # Josef Mazač
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Josef Mazač je označen na fotografii sig_ L17_36_Z_I- Z_inv_c_998_1893-1900_Ceska_Kamenice_107 datované 1893, která je před datem jeho narození 22. srpna 1898.
+> * Josef Mazač je označen na fotografii N_I- N_inv_c_985_sig_L17_23_1897-1902_Ceska_Kamenice_064 datované 1897, která je před datem jeho narození 22. srpna 1898.

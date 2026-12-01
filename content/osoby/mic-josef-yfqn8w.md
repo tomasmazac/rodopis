@@ -12,6 +12,9 @@ mother: dd7q8d
 ---
 # Josef Míč
 
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Míč je označen na fotografii IMG_0528 datované 20. června 2018, což je po datu jeho úmrtí 10. května 1979.
+
 **Josef Míč** byl nejstarším synem [Václava Míče](mic-vaclav-q0wp7y.md) a [Anny Laurichové](laurichova-anna-dd7q8d.md). Narodil se 9. srpna 1894 ve [Studenci](https://cs.wikipedia.org/wiki/Studenec_(okres_Semily)) čp. 164. [^1]
 
 V letech 1906–1908 chodil do 2. a 3. ročníku do měšťanské školy na Husově náměstí v [Benátkách nad Jizerou](https://cs.wikipedia.org/wiki/Ben%C3%A1tky_nad_Jizerou). \[?]

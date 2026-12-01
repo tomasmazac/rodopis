@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # mrtvá Průšková
+
+> [!WARNING] MOŽNÁ CHYBA
+> mrtvá dcera Průšková má místo narození 'Nová Ves u Bakova č. 21', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Nová Ves u Bakova č. 11' se objevuje 5krát.

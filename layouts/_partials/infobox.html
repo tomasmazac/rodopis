@@ -83,8 +83,8 @@
     {{- $html = printf "%s</table>\n" $html -}}
   {{- end -}}
   {{- $html = printf "%s</aside>\n" $html -}}
-  {{- /* After the title and the generated-page notice, so the box sits beside the opening text. */ -}}
-  {{- with findRE `(?s)^.*?</h1>\s*(?:<div class="custom-block warning">.*?</div>\s*)?` $content 1 -}}
+  {{- /* After the title and every notice under it, so the box sits beside the opening text. */ -}}
+  {{- with findRE `(?s)^.*?</h1>\s*(?:<div class="custom-block warning">.*?</div>\s*)*` $content 1 -}}
     {{- $content = replace $content (index . 0) (printf "%s%s" (index . 0) $html) 1 -}}
   {{- else -}}
     {{- $content = printf "%s%s" $html $content -}}

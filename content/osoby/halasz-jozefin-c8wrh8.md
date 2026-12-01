@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Jozefin Halász
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozefin Trnka (rozená Halász) je označena na fotografii CIMG1390 datované 15. ledna 2009, což je po datu jejího úmrtí 1971.

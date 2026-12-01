@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Agneša Ballová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Agneša Račková (rozená Ballová) má místo narození 'Malý Lapáš 3', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Malý Lapáš 4' se objevuje dvakrát.

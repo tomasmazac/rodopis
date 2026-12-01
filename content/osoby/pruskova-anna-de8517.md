@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Anna Průšková
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Anna Průšková má místo narození 'Nová Ves u Bakova č. 11', které se objevuje 5krát v rodokmenu, zatímco podobné hláskování 'Nová Ves u Bakova č. 15' se objevuje 49krát.
+> * Anna Průšková má místo úmrtí 'Nová Ves u Bakova č. 11', které se objevuje 5krát v rodokmenu, zatímco podobné hláskování 'Nová Ves u Bakova č. 15' se objevuje 49krát.

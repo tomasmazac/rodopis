@@ -16,3 +16,6 @@ isGenerated: true
 ---
 
 # Zdeněk Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Zdeněk Škobis je označen na fotografii 500087_691235e5budj1110619aw8_A datované 6. února 2016, což je po datu jeho úmrtí 19. května 1948.

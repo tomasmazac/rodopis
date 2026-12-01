@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Marie Škobisová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Škobisová má místo narození 'Jílové 46', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

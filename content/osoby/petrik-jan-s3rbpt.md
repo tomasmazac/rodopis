@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Ján Petrík
+
+> [!WARNING] MOŽNÁ CHYBA
+> Ján Petrík je označen na fotografii IMG_1193 datované 25. října 2014, což je po datu jeho úmrtí 22. října 1991.

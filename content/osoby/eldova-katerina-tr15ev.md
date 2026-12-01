@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Kateřina Eldová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Nosálková (rozená Eldová) má místo úmrtí 'Kosmonosy čp. 89', které se objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 88' se objevuje 4krát.

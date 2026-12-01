@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Anna Škobisová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Koliášová (rozená Škobisová) (narozena 1768) není označena jako zesnulá a má poněkud hodně roků (258 let).

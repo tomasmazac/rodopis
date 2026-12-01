@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Anton Recký
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anton Recký je označen na fotografii Hrob Antona Réckeho a manželky Margity datované 12. srpna 2018, což je po datu jeho úmrtí 2. července 1988.

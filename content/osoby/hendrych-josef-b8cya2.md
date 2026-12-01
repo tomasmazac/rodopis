@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Josef Hendrych
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Hendrych (narozen 12. května 1886) není označen jako zesnulý a má poněkud hodně roků (140 let).

@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Antonia Fousková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Datum svatby Antonia Tomsová (rozená Fousková) (21. února 1837) se objevuje po datu její smrti (5. listopadu 1836).

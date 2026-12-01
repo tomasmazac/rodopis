@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # Irena Rumanovská
+
+> [!WARNING] MOŽNÁ CHYBA
+> Irena Arvay (rozená Rumanovská) má příjmení 'Rumanovská', které se už jednou objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Rumanovský' se objevuje 6krát.

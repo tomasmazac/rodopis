@@ -16,6 +16,9 @@ mother: r80rzn
 > - Chybí matriční záznam o sňatku nebo oddací list.
 > - Chybí matriční záznam o úmrtí nebo úmrtní list.
 
+> [!WARNING] MOŽNÁ CHYBA
+> Ján Kišš je označen na fotografii Cintorín Malý Lapáš (hrob č. 25) datované 25. října 2014, což je po datu jeho úmrtí 31. března 1920.
+
 **Ján Kišš** byl synem Martina Kišše a Márie Ballové. Narodil se 19. září 1873 na Veľkém Lapáši. [^1]
 
 > Napriek tomu, že Ján Kiss zomrel 31.3.1920, to znamená 2 roky po 1. svetovej vojne, je

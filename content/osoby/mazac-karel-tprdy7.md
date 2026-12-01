@@ -16,6 +16,9 @@ yDna: I-FT413013
 ---
 # Karel Mazač
 
+> [!WARNING] MOŽNÁ CHYBA
+> Karel Mazač je označen na fotografii VRS_N6_1882-1885_354 datované 29. května 2015, což je po datu jeho úmrtí 18. srpna 1952.
+
 **Karel Mazač** byl nejstarším synem [Josefa Mazače](mazac-josef-bn9bff.md) a [Marie Škobisové](skobisova-marie-q0r7kx.md). Narodil se 29. prosince 1884 v Praze ve [Vršovicích](https://cs.wikipedia.org/wiki/Vr%C5%A1ovice) čp. 166 (dnes pravděpodobně adresa [Krymská 166/43](https://goo.gl/maps/omBN8RrcksSdRxAh6)). [^1]
 
 Pravděpodobně ještě před nástupem do [obecné školy](https://cs.wikipedia.org/wiki/Obecn%C3%A1_%C5%A1kola) se jeho rodiče rozhodli pro přestěhování do [České Kamenice](https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_Kamenice).

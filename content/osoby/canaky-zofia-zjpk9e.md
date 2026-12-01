@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Žofia Čanaky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Žofia Belániová (rozená Čanaky) je označena na fotografii Rodina Belániová, potomkovia Jozefíny Csanakyovej, rod. Reczkej, dcéry Juraja Reczkeho datované 27. července 2017, což je po datu jejího úmrtí 1993.

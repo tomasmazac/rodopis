@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # František Pavelka
+
+> [!WARNING] MOŽNÁ CHYBA
+> František Pavelka je označen na fotografii CZEC0004D_Matriky-Church-books- Hradec-Kr†lovā-115-14-1848-1855_00361 datované 1848, která je před datem jeho narození 10. října 1854.

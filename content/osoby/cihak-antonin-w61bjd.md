@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Antonín Čihák
+
+> [!WARNING] MOŽNÁ CHYBA
+> Antonín Čihák má místo narození 'Jílové 33', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 13' se objevuje 5krát.

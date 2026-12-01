@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Marie Tondrová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Švermová (rozená Tondrová) má místo úmrtí 'Hrubý Ptýrov 5', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Hrubý Ptýrov 4' se objevuje dvakrát.

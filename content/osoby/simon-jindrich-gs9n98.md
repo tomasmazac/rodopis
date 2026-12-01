@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Jindřich Šimon
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jindřich Šimon má místo úmrtí 'Kosmonosy 147', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Kosmonosy 157' se objevuje 3krát.

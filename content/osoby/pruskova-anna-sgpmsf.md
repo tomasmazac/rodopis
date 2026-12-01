@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Anna Průšková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Datum svatby Anna Kocourková (rozená Průšková) (19. února 1789) se objevilo před jejím datem narození (10. prosince 1856).

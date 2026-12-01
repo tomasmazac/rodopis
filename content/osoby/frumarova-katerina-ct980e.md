@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Kateřina Frumarová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Frumarová má místo narození 'Brodce 14', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Brodce 114' se objevuje 11krát.

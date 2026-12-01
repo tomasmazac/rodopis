@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Kateřina Průšková
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Formáčková (rozená Průšková) má místo úmrtí 'Dolánky č. 1', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Dolánky č. 3' se objevuje 3krát.

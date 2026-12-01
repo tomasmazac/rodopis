@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Valburga Božena Taxová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Valburga Božena Taxová (narozena 27. října 1877) není označena jako zesnulá a má poněkud hodně roků (149 let).

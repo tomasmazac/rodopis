@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Jan Vítek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jan Vítek se narodil 31. května 1815, po smrti své matky Kateřina Vítková (rozená Zemanová) 26. srpna 1788.

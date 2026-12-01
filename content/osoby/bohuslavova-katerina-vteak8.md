@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Kateřina Bohuslavová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Šimonová (rozená Bohuslavová) má místo úmrtí 'Kosmonosy 147', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Kosmonosy 157' se objevuje 3krát.

@@ -13,6 +13,12 @@ mtDna: H1c3
 ---
 # Marie Konaříková (roz. Šístková)
 
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Marie Jana Konaříková (rozená Šístková) je označena na fotografii IMG_0574 datované 20. června 2018, což je po datu jejího úmrtí 10. května 1949.
+> * Marie Jana Konaříková (rozená Šístková) je označena na fotografii IMG_0572 datované 20. června 2018, což je po datu jejího úmrtí 10. května 1949.
+> * Marie Jana Konaříková (rozená Šístková) je označena na fotografii IMG_0576 datované 20. června 2018, což je po datu jejího úmrtí 10. května 1949.
+
 **Marie Jana Konaříková** (roz. **Šístková**) byla nejstarší dcerou [Františka Šístka](sistek-frantisek-nyr37g.md) a [Marie Pavelkové](pavelkova-marie-ag201r.md). Narodila se 29. září 1897 v Praze čp. 1711/II. [^1][^2]
 
 {{< photo src="Photo1500246.jpg" alt="Sestry Marie a Anna Šístkovy (nedatováno)" size="md" >}}

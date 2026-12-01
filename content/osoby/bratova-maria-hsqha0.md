@@ -15,6 +15,9 @@ mother: "Františka Rapavá (?–?)"
 > - Chybí matriční záznam o sňatku nebo oddací list.
 > - Chybí matriční záznam o úmrtí nebo úmrtní list.
 
+> [!WARNING] MOŽNÁ CHYBA
+> Mária Kiššová (rozená Bratová) je označena na fotografii Cintorín Malý Lapáš (hrob č. 25) datované 25. října 2014, což je po datu jejího úmrtí 6. ledna 1963.
+
 **Mária Kiššová** (roz. **Bratová**) byla dcerou Ján Brata a Františky Rapavé. Narodila se 13. dubna 1877 v [Dolných Obdokovciach](https://sk.wikipedia.org/wiki/Doln%C3%A9_Obdokovce) čp. 29. [^1]
 
 ## Zdroje

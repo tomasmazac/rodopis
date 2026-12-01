@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Alžběta Hendrychová
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Alžběta Hendrychová má místo narození 'Kosmonosy čp. 28', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 88' se objevuje 4krát.
+> * Alžběta Hendrychová má místo úmrtí 'Kosmonosy čp. 28', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 88' se objevuje 4krát.

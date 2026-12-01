@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Anna Réczky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Kaiser (rozená Réczky) (narozena 3. února 1856) není označena jako zesnulá a má poněkud hodně roků (170 let).

@@ -8,3 +8,6 @@ isGenerated: true
 ---
 
 # Jan Černý
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jan Černý má příjmení 'Černý', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Černá' se objevuje dvakrát.

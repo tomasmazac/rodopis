@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Marie Tauchmanová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Laurichová (rozená Tauchmanová) má místo úmrtí 'Studenec 72', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Studenec 12' se objevuje 4krát.

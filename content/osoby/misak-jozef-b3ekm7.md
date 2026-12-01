@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Jozef Mišák
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozef Mišák je označen na fotografii Rodina Mišáková, Jozef a Helena rod. Récka, dcéra Milana a Boženy Réckych datované 10. května 2008, což je po datu jeho úmrtí 2007.

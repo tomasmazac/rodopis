@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Josef Laurych
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Laurych má příjmení 'Laurych', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Laurich' se objevuje 5krát.

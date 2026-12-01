@@ -12,3 +12,8 @@ isGenerated: true
 ---
 
 # Jan Schmidt
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Jan Schmidt má místo úmrtí 'Kosmonosy čp. 118', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 115' se objevuje 4krát.
+> * Jan Schmidt má místo narození 'Kosmonosy čp. 82', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 88' se objevuje 4krát.

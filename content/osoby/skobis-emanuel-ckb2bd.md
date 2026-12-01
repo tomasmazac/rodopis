@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Emanuel Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Emanuel Škobis má místo narození 'Pyšely 57', které se objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Pyšely 56' se objevuje 5krát.

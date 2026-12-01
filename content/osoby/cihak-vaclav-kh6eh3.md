@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Václav Čihák
+
+> [!WARNING] MOŽNÁ CHYBA
+> Václav Čihák má místo úmrtí 'Jílové 27', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 28' se objevuje dvakrát.

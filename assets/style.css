@@ -120,7 +120,8 @@ tr:nth-child(2n) { background: #f6f8fa; }
 img { max-width: 100%; }
 
 /* Warning blocks: page alerts and the GEDCOM notice */
-.custom-block { margin: 1rem 0; padding: 0.1rem 1.5rem; border-left: 0.5rem solid; }
+/* flow-root: a notice beside the infobox ends at its edge instead of running behind it. */
+.custom-block { display: flow-root; margin: 1rem 0; padding: 0.1rem 1.5rem; border-left: 0.5rem solid; }
 .custom-block.warning { background: var(--warning-bg); border-color: var(--warning-border); color: #6b5900; }
 .custom-block-title { font-weight: 600; margin-bottom: -0.4rem; color: var(--warning-title); }
 

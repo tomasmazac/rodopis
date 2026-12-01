@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Marie Škobisová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Marie Škobisová má místo narození 'Jílové 119', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 116' se objevuje 5krát.

@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Terezie Taxová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Terezie Škobisová (rozená Taxová) má místo narození 'Jílové 122', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 120' se objevuje 4krát.

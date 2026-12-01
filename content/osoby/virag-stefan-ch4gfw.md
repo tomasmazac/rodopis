@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Štefan Virág
+
+> [!WARNING] MOŽNÁ CHYBA
+> Štefan Virág je označen na fotografii Hrob rodiny Virágovej datované 12. srpna 2018, což je po datu jeho úmrtí 1973.

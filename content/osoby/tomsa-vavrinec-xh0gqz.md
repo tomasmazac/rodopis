@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Vavřinec Tomsa
+
+> [!WARNING] MOŽNÁ CHYBA
+> Vavřinec Tomsa se narodil 23. července 1817, po smrti svého otce František Tomsa 16. února 1796.

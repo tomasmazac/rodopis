@@ -13,3 +13,8 @@ isGenerated: true
 ---
 
 # Anna Nosálková
+
+> [!WARNING] MOŽNÁ CHYBA
+>
+> * Anna Nosálková má místo narození 'Kosmonosy 87', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy 89' se objevuje 3krát.
+> * Anna Nosálková má místo úmrtí 'Kosmonosy 88', které se objevuje dvakrát v rodokmenu, zatímco podobné hláskování 'Kosmonosy 89' se objevuje 3krát.

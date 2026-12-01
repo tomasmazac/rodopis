@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Alois Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Alois Škobis má místo narození 'Jílové 166', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Johanna Hendrychová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Johanna Řezáčová (rozená Hendrychová) má místo narození 'Kosmonosy čp. 6', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 7' se objevuje dvakrát.

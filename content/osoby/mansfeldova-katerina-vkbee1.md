@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Kateřina Mansfeldová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Kateřina Mansfeldová (narozena 30. července 1724) a její sestra Kateřina Mansfeldová (narozena 1739) mají stejné křestní jméno.

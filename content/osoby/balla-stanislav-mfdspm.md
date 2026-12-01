@@ -15,6 +15,9 @@ children:
 
 # Stanislav Balla
 
+> [!WARNING] MOŽNÁ CHYBA
+> Stanislav Balla je označen na fotografii Balla, Stanislav; Veronika, Chromová – pomník datované 25. října 2014, což je po datu jeho úmrtí 1. listopadu 1958.
+
 **Stanislav Balla** byl synem Jozefa Bally a Márie Lacové. Spolu se svým bratrem Adamem se narodil 7. května 1895 na [Malém Lapáši](https://cs.wikipedia.org/wiki/Mal%C3%BD_Lap%C3%A1%C5%A1). [^1] 7. listopadu 1922 se oženil s [Veronikou Chromou](chroma-veronika-vga2f0.md). [^1]
 
 {{< photo src="Photo1500569-Enhanced.jpg" alt="Stanislav Balla (nedatováno)" size="md" >}}

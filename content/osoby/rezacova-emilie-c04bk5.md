@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Emilie Řezáčová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Emilie Řezáčová má místo úmrtí 'Kosmonosy čp. 119', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kosmonosy čp. 115' se objevuje 4krát.

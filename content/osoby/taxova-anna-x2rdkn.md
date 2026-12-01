@@ -10,3 +10,6 @@ isGenerated: true
 ---
 
 # Anna Taxová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Anna Taxová (narozena 17. února 1882) není označena jako zesnulá a má poněkud hodně roků (144 let).

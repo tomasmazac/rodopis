@@ -14,3 +14,6 @@ isGenerated: true
 ---
 
 # Antonín Nejedlý
+
+> [!WARNING] MOŽNÁ CHYBA
+> Antonín Nejedlý má příjmení 'Nejedlý', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Nejedlá' se objevuje dvakrát.

@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Jan Buriánek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jan Buriánek (narozen 1. července 1731) a jeho bratr Jan Buriánek (narozen 21. listopadu 1732) mají stejné křestní jméno.

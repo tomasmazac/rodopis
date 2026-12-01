@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Jozef Balla
+
+> [!WARNING] MOŽNÁ CHYBA
+> Jozef Balla má 2 údaje o úmrtí.

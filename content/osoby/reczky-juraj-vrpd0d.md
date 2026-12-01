@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Juraj Réczky
+
+> [!WARNING] MOŽNÁ CHYBA
+> Juraj Réczky je označen na fotografii reczky-juraj-pomnik datované 25. října 2014, což je po datu jeho úmrtí 28. listopadu 1920.

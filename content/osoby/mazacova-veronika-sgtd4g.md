@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Veronika Mazačová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Veronika Mazačová má místo úmrtí 'Kounice 66', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Kounice 46' se objevuje 16krát.

@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Josef Průšek
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef Průšek (narozen 1794) a jeho bratr Josef Průšek z Násedlnice (narozen 1. února 1799) mají stejné křestní jméno.

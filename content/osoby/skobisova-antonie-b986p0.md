@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Antonie Škobisová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Antonie Škobisová má místo úmrtí 'Jílové 6', které se objevuje 3krát v rodokmenu, zatímco podobné hláskování 'Jílové 16' se objevuje 7krát.

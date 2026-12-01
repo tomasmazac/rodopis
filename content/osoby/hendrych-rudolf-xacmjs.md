@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Rudolf Hendrych
+
+> [!WARNING] MOŽNÁ CHYBA
+> Rudolf Hendrych (narozen 31. prosince 1877) není označen jako zesnulý a má poněkud hodně roků (149 let).

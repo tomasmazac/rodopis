@@ -12,3 +12,6 @@ isGenerated: true
 ---
 
 # Cecílie Réczká
+
+> [!WARNING] MOŽNÁ CHYBA
+> Cecílie Réczká má příjmení 'Réczká', které se už dvakrát objevuje v rodokmenu, zatímco podobné hláskování 'Récká' se objevuje 8krát.

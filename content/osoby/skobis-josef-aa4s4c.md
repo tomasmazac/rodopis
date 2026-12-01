@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Josef Škobis
+
+> [!WARNING] MOŽNÁ CHYBA
+> Josef František Škobis má místo narození 'Pyšely 46', které se už jednou objevuje v rodokmenu, zatímco podobné hláskování 'Pyšely 56' se objevuje 5krát.

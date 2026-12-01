@@ -19,6 +19,9 @@ mtDna: W6an
 >
 > * Chybí matriční záznam o narození nebo rodný list.
 
+> [!WARNING] MOŽNÁ CHYBA
+> Veronika Ballová (rozená Chromá) je označena na fotografii Balla, Stanislav; Veronika, Chromová – pomník datované 25. října 2014, což je po datu jejího úmrtí 13. září 1981.
+
 **Veronika Ballová** (rozená **Chromá**) byla dcerou Štefana Chromého a Márie Záhumenické. Narodila se 4. června 1903 na Veľkém Lapáši. \[1–4] 
 
 Dne 7. listopadu 1922 se na Veľkém Lapáši provdala za [Stanislava Ballu](balla-stanislav-mfdspm.md). \[1–2]

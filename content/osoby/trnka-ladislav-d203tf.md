@@ -13,3 +13,6 @@ isGenerated: true
 ---
 
 # Ladislav Trnka
+
+> [!WARNING] MOŽNÁ CHYBA
+> Ladislav Trnka je označen na fotografii Matous&Ladislav datované 24. března 2009, což je po datu jeho úmrtí 27. října 2008.

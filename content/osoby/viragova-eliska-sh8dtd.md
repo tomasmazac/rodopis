@@ -11,3 +11,6 @@ isGenerated: true
 ---
 
 # Eliška Virágová
+
+> [!WARNING] MOŽNÁ CHYBA
+> Eliška Virágová je označena na fotografii Hrob rodiny Virágovej datované 12. srpna 2018, což je po datu jejího úmrtí 2006.
